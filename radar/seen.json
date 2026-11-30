@@ -1,200 +1,5 @@
 [
   {
-    "topic_id": "openai_official",
-    "title": "Gondola doubles revenue as its team builds more with Codex",
-    "tokens": [
-      "as",
-      "builds",
-      "codex",
-      "doubles",
-      "gondola",
-      "its",
-      "more",
-      "revenue",
-      "team",
-      "with"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "openai_official",
-    "title": "Holiday Extras is rethinking what it can build with Codex",
-    "tokens": [
-      "build",
-      "can",
-      "codex",
-      "extras",
-      "holiday",
-      "is",
-      "it",
-      "rethinking",
-      "what",
-      "with"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "ai_agents",
-    "title": "구글, AI 에이전트 특화 `제미나이4 네온` 출시… 작업 비용 32% 절감",
-    "tokens": [
-      "ai",
-      "구글",
-      "네온",
-      "비용",
-      "에이전트",
-      "작업",
-      "절감",
-      "제미나이4",
-      "출시",
-      "특화"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "useful_info",
-    "title": "엔비디아-KAIST, 한국어 AI 데이터셋 만든다…“국내 기업들에 무료 개방” [팩플]",
-    "tokens": [
-      "ai",
-      "kaist",
-      "개방",
-      "국내",
-      "기업들에",
-      "데이터셋",
-      "만든다",
-      "무료",
-      "엔비디아",
-      "팩플",
-      "한국어"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "gemini_update",
-    "title": "Apple CarPlay 구글이 또 한 번 멋진 업데이트를 받았습니다. 이제 차 안에서 구글과 채팅할 수 있습니다. Gemini",
-    "tokens": [
-      "apple",
-      "carplay",
-      "gemini",
-      "구글과",
-      "구글이",
-      "멋진",
-      "받았습니다",
-      "안에서",
-      "업데이트를",
-      "이제",
-      "있습니다",
-      "채팅할"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "loan",
-    "title": "금리 내릴 땐 나란히, 올릴 땐 ‘껑충’…신용대출 이자 상승폭, 예금의 2배",
-    "tokens": [
-      "2배",
-      "금리",
-      "껑충",
-      "나란히",
-      "내릴",
-      "상승폭",
-      "신용대출",
-      "예금의",
-      "올릴",
-      "이자"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "digital_tip",
-    "title": "아이폰X 이후 최대 변화 오나…‘아이폰20 프로’ 신기능 총정리",
-    "tokens": [
-      "변화",
-      "신기능",
-      "아이폰20",
-      "아이폰x",
-      "오나",
-      "이후",
-      "총정리",
-      "최대",
-      "프로"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "ai_video_tools",
-    "title": "엔비디아, AI 전용 소형 데스크톱 'RTX 스파크' 출시",
-    "tokens": [
-      "ai",
-      "rtx",
-      "데스크톱",
-      "소형",
-      "스파크",
-      "엔비디아",
-      "전용",
-      "출시"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "platform",
-    "title": "\"릴스에서 아마존 상품 판다\"…인스타그램, 쇼핑 수익화 확대",
-    "tokens": [
-      "릴스에서",
-      "상품",
-      "쇼핑",
-      "수익화",
-      "아마존",
-      "인스타그램",
-      "판다",
-      "확대"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "platform",
-    "title": "\"네이버 메이트, 새 도전의 계기\"…크리에이터가 본 AI 플랫폼 [현장]",
-    "tokens": [
-      "ai",
-      "계기",
-      "네이버",
-      "도전의",
-      "메이트",
-      "크리에이터가",
-      "현장"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "loan",
-    "title": "대출금리 낮추랬더니 우대금리 축소?⋯금융당국 점검 착수",
-    "tokens": [
-      "금융당국",
-      "낮추랬더니",
-      "대출금리",
-      "우대금리",
-      "점검",
-      "착수",
-      "축소"
-    ],
-    "date": "2026-11-22"
-  },
-  {
-    "topic_id": "loan",
-    "title": "“주담대 금리 치솟아도 돈 빌릴 곳 없으니”…집단대출 늘며 잔액 증가폭 ‘쑥’",
-    "tokens": [
-      "금리",
-      "늘며",
-      "빌릴",
-      "없으니",
-      "잔액",
-      "주담대",
-      "증가폭",
-      "집단대출",
-      "치솟아도"
-    ],
-    "date": "2026-11-22"
-  },
-  {
     "topic_id": "creator_ambassador",
     "title": "오산 도민체전 시민과 함께 추진…서포터즈 100명 모집",
     "tokens": [
@@ -1679,5 +1484,322 @@
       "호황의"
     ],
     "date": "2026-11-29"
+  },
+  {
+    "topic_id": "youtube_analytics_official",
+    "title": ", version 1.0 of the weekly references report for content owners ( content_owner_active_references_a1 ) is deprecated and has been replaced by Version 1.1 ( content_owner_active_re",
+    "tokens": [
+      "a1",
+      "active",
+      "and",
+      "been",
+      "by",
+      "content",
+      "deprecated",
+      "for",
+      "has",
+      "is",
+      "of",
+      "owner",
+      "owners",
+      "re",
+      "references",
+      "replaced",
+      "report",
+      "the",
+      "version",
+      "weekly"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "youtube_shopping",
+    "title": "유튜브 쇼핑, G마켓 연동…크리에이터 수수료 최대 45%",
+    "tokens": [
+      "g마켓",
+      "쇼핑",
+      "수수료",
+      "연동",
+      "유튜브",
+      "최대",
+      "크리에이터"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "openai_official",
+    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+    "tokens": [
+      "astra",
+      "financial",
+      "gpt",
+      "hebbia",
+      "improvements",
+      "in",
+      "research",
+      "sees",
+      "with"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "loan",
+    "title": "주담대 '연 5%' 육박‥중기대출과 격차 최대",
+    "tokens": [
+      "격차",
+      "육박",
+      "주담대",
+      "중기대출과",
+      "최대"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "youtube_shop_affiliate",
+    "title": "G마켓, 유튜브 쇼핑 제휴…韓 오픈마켓 최초 공식 연동",
+    "tokens": [
+      "g마켓",
+      "공식",
+      "쇼핑",
+      "연동",
+      "오픈마켓",
+      "유튜브",
+      "제휴",
+      "최초"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "mobile_tip",
+    "title": "삼성 갤럭시, 사진 찍은 뒤 각도까지 바꾼다…AI 편집 기능 '리컴포즈' 개발 정황",
+    "tokens": [
+      "ai",
+      "각도까지",
+      "개발",
+      "갤럭시",
+      "리컴포즈",
+      "바꾼다",
+      "사진",
+      "삼성",
+      "정황",
+      "찍은",
+      "편집"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "loan",
+    "title": "주담대 금리 4.98%… 중기대출 넘어섰다",
+    "tokens": [
+      "금리",
+      "넘어섰다",
+      "주담대",
+      "중기대출"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "benefit",
+    "title": "'KT 해킹' 해지 위약금 환급 신청 오늘 밤 마감",
+    "tokens": [
+      "kt",
+      "마감",
+      "위약금",
+      "해지",
+      "해킹",
+      "환급"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "loan",
+    "title": "주담대 금리, 중기대출보다 0.33%p 높아…역전폭 역대 최대 수준",
+    "tokens": [
+      "금리",
+      "높아",
+      "수준",
+      "역대",
+      "역전폭",
+      "주담대",
+      "중기대출보다",
+      "최대"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "ai_video_tools",
+    "title": "드라마 보고 주인공과 대화…인터랙티브 AI 드라마 플랫폼 '마주' 출시",
+    "tokens": [
+      "ai",
+      "대화",
+      "드라마",
+      "마주",
+      "보고",
+      "인터랙티브",
+      "주인공과",
+      "출시"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "platform",
+    "title": "유튜브 쇼핑에 G마켓도 참전…셀러·크리에이터 연결 고리 넓힌다",
+    "tokens": [
+      "g마켓도",
+      "고리",
+      "넓힌다",
+      "셀러",
+      "쇼핑에",
+      "연결",
+      "유튜브",
+      "참전",
+      "크리에이터"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "deposit",
+    "title": "기준금리 따라 은행 예금금리도…연 3%대→4%대 속속",
+    "tokens": [
+      "기준금리",
+      "따라",
+      "속속",
+      "예금금리도",
+      "은행"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "ai_creator",
+    "title": "태니엄, 에이전트사이트 출시...AI 에이전트 가시성·통제 기능 강화",
+    "tokens": [
+      "ai",
+      "가시성",
+      "강화",
+      "에이전트",
+      "에이전트사이트",
+      "출시",
+      "태니엄",
+      "통제"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "ai_image_tools",
+    "title": "[단독] 생성형 AI '뤼튼' 내년 1월 1일 서비스 종료",
+    "tokens": [
+      "1월",
+      "1일",
+      "ai",
+      "내년",
+      "단독",
+      "뤼튼",
+      "생성형",
+      "종료"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "deposit",
+    "title": "“주식 팔고 예금 넣을까”...은행 예금금리 다시 오른다",
+    "tokens": [
+      "넣을까",
+      "다시",
+      "예금",
+      "예금금리",
+      "오른다",
+      "은행",
+      "주식",
+      "팔고"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "ai_video_tools",
+    "title": "클링 AI-3D 모델링 결합한 ‘발도소녀’…서울독립영화제 공개",
+    "tokens": [
+      "3d",
+      "ai",
+      "결합한",
+      "모델링",
+      "발도소녀",
+      "서울독립영화제",
+      "클링"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "youtube_ypp",
+    "title": "유튜브·G마켓 '맞손'…첫 오픈마켓 연동에 '유튜버' 수익 늘까",
+    "tokens": [
+      "g마켓",
+      "늘까",
+      "맞손",
+      "연동에",
+      "오픈마켓",
+      "유튜버",
+      "유튜브"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "deposit",
+    "title": "예금금리 오르자 주담대 금리도 ‘껑충’…변동형은 6% 뚫렸다",
+    "tokens": [
+      "금리도",
+      "껑충",
+      "뚫렸다",
+      "변동형은",
+      "예금금리",
+      "오르자",
+      "주담대"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "ai_product_news",
+    "title": "AI 안경 로키드 \"열린 생태계로 승부\"…내년 유료구독 출시",
+    "tokens": [
+      "ai",
+      "내년",
+      "로키드",
+      "생태계로",
+      "승부",
+      "안경",
+      "열린",
+      "유료구독",
+      "출시"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "ai_image_tools",
+    "title": "엔비디아, AI 전용 소형 데스크톱 'RTX 스파크' 출시",
+    "tokens": [
+      "ai",
+      "rtx",
+      "데스크톱",
+      "소형",
+      "스파크",
+      "엔비디아",
+      "전용",
+      "출시"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "topic_id": "smallbiz_money",
+    "title": "“선착순 한계 넘는다”…소진공, 정책자금 지원 개선안 대상 선정",
+    "tokens": [
+      "개선안",
+      "넘는다",
+      "대상",
+      "선정",
+      "선착순",
+      "소진공",
+      "정책자금",
+      "한계"
+    ],
+    "date": "2026-11-30"
   }
 ]
