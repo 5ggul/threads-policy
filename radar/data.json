@@ -1,42 +1,35 @@
 {
-  "generated_at": "2026-12-13 00:03 KST",
+  "generated_at": "2026-12-13 22:50 KST",
   "counts": {
     "부업": 3,
     "재테크": 6,
-    "혜택": 0,
+    "혜택": 1,
     "SNS분석": 0,
     "리뷰어": 3,
-    "AI": 3,
-    "꿀팁": 1,
+    "AI": 4,
+    "꿀팁": 0,
     "플랫폼": 0
   },
   "items": [
     {
-      "id": "creator_commerce-유튜브쇼핑g마켓연동크리에이터수수료최대45",
-      "topic_id": "creator_commerce",
-      "lane": "부업",
-      "label": "크리에이터 커머스",
+      "id": "openai_official-sierracompletes3monthsofworkin2dayswithcod",
+      "topic_id": "openai_official",
+      "lane": "AI",
+      "label": "OpenAI 공식",
       "status": "PICK",
-      "score": 83,
-      "headline": "유튜브 쇼핑, G마켓 연동…크리에이터 수수료 최대 45%",
-      "why_now": "실제 수익 구조나 정산 조건에 연결되는 변화.",
-      "angle": "콘텐츠에서 구매·예약으로 이어지는 실제 수익구조",
-      "check_first": "플랫폼 공식 제휴조건·수수료·정산주기 확인",
-      "money_signal": [
-        "45%"
-      ],
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "source_count": 2,
+      "score": 82,
+      "headline": "Sierra completes 3 months of work in 2 days with Codex",
+      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
+      "angle": "공식 업데이트 중 실제 써볼 기능과 기존 작업 흐름 변화",
+      "check_first": "공식 원문에서 출시일·대상 요금제·지역 제한 확인",
+      "money_signal": [],
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "source_count": 1,
       "sources": [
         {
-          "name": "뉴스1",
-          "title": "유튜브 쇼핑, G마켓 연동…크리에이터 수수료 최대 45%",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03eDExcG5PemtpMkJCT3h3djE0X1JxVVFLaDBmRk93OHZ0ZUxSN0ZiRHJ5bThmZU15MHZfOG5OeW5JeEd4VE50TlptbzRRY1FUWmdYSEoyWWk4TE5nQ1VCN1lMcDlFUmM2?oc=5"
-        },
-        {
-          "name": "아주경제",
-          "title": "G마켓, 국내 오픈마켓 첫 유튜브 쇼핑 연동…크리에이터에 최대 45% 수수료",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Wa0FKQ2ZqVEFNWWhJaG9pR0xRZU15N2dTbmcyaFg5azczWVhFYUVLN1lXV0ZaU1cxUWlzS1dzUHhhcFFoWEI0MnB2dWkzRVl3c2N0bFM4ZUdKd9IBWEFVX3lxTE1rMVNLSXI1VjNIRGpURktaVURuTlZESWF1UFYtSXZMTTZEMHRpc1hXY3FyOGlpd3ZXNUcxaThYM3hSSWlGZy0xMFVhSVhpeG92NnlIb2xTY3o?oc=5"
+          "name": "OpenAI 공식",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
         }
       ]
     },
@@ -59,6 +52,30 @@
           "name": "OpenAI 공식",
           "title": "Bringing dots to more people in ChatGPT",
           "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        }
+      ]
+    },
+    {
+      "id": "creator_commerce-g마켓국내오픈마켓첫유튜브쇼핑연동크리에이터에최대45수수료",
+      "topic_id": "creator_commerce",
+      "lane": "부업",
+      "label": "크리에이터 커머스",
+      "status": "PICK",
+      "score": 82,
+      "headline": "G마켓, 국내 오픈마켓 첫 유튜브 쇼핑 연동…크리에이터에 최대 45% 수수료",
+      "why_now": "실제 수익 구조나 정산 조건에 연결되는 변화.",
+      "angle": "콘텐츠에서 구매·예약으로 이어지는 실제 수익구조",
+      "check_first": "플랫폼 공식 제휴조건·수수료·정산주기 확인",
+      "money_signal": [
+        "45%"
+      ],
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "아주경제",
+          "title": "G마켓, 국내 오픈마켓 첫 유튜브 쇼핑 연동…크리에이터에 최대 45% 수수료",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Wa0FKQ2ZqVEFNWWhJaG9pR0xRZU15N2dTbmcyaFg5azczWVhFYUVLN1lXV0ZaU1cxUWlzS1dzUHhhcFFoWEI0MnB2dWkzRVl3c2N0bFM4ZUdKd9IBWEFVX3lxTE1rMVNLSXI1VjNIRGpURktaVURuTlZESWF1UFYtSXZMTTZEMHRpc1hXY3FyOGlpd3ZXNUcxaThYM3hSSWlGZy0xMFVhSVhpeG92NnlIb2xTY3o?oc=5"
         }
       ]
     },
@@ -134,6 +151,55 @@
       ]
     },
     {
+      "id": "loan-우리변동주담대우대금리03p낮춘다",
+      "topic_id": "loan",
+      "lane": "재테크",
+      "label": "대출·금리",
+      "status": "WATCH",
+      "score": 75,
+      "headline": "우리銀, 변동 주담대 우대금리 0.3%p 낮춘다",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
+      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
+      "money_signal": [
+        "0.3%"
+      ],
+      "published_at": "2026-12-13T02:11:18+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "서울경제",
+          "title": "우리銀, 변동 주담대 우대금리 0.3%p 낮춘다",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yWnBqTER6eGlsTVB5cnpTWnd0blpkTjhta1dER25rWm5FRGNnU1hYd05EUGw2cnJaVG9kd2p2OHBTSDI2REdDTTQxajZVaUplYnfSAVNBVV95cUxQV3VaSko4NmtCY0JIRHdoZkRIN1dKTzc4QkpuZGpwanFpNElZeUlldmg1MVB4NXpveGFoN01ZblQ5ekVLOUJOMnVfUE5ueTJfT1p5Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "loan-기준금리325로인상주담대금리65넘었다",
+      "topic_id": "loan",
+      "lane": "재테크",
+      "label": "대출·금리",
+      "status": "WATCH",
+      "score": 75,
+      "headline": "기준금리 3.25%로 인상, 주담대 금리 6.5% 넘었다",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
+      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
+      "money_signal": [
+        "3.25%",
+        "6.5%"
+      ],
+      "published_at": "2026-12-09T01:47:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "네이버페이 머니스토리",
+          "title": "기준금리 3.25%로 인상, 주담대 금리 6.5% 넘었다",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PUHJoTkg2RHFNNnZJVUpseGkxZmVmbmg0b2RCeW1LUGVwQnNxMWRhOU91TkRCX0lnempIQWUzMkEtdjV6Qk5hUWMwN0lacG94eVBGRVVPSjQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "pension_tax-신한투자증권irp입금액3212월에몰려납입전공제한도확인",
       "topic_id": "pension_tax",
       "lane": "재테크",
@@ -158,6 +224,30 @@
       ]
     },
     {
+      "id": "loan-가계대출금리5돌파에도빚은매달5조씩벼랑끝30대자영업자",
+      "topic_id": "loan",
+      "lane": "재테크",
+      "label": "대출·금리",
+      "status": "WATCH",
+      "score": 72,
+      "headline": "가계대출 금리 5% 돌파에도 빚은 매달 5조씩↑…벼랑 끝 30대·자영업자",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
+      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
+      "money_signal": [
+        "5%"
+      ],
+      "published_at": "2026-12-12T21:50:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "뉴스1",
+          "title": "가계대출 금리 5% 돌파에도 빚은 매달 5조씩↑…벼랑 끝 30대·자영업자",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PQUk0aVNrNWNOUElQT0drejFBRjB0di1wZkZxWkNrNGFYQkFuZlF6bjF3ZXJwZVlBSlZabFpJU3ZRSENLMkdZRHR0eGkyVEw3eldrNQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "deposit-은행권예금금리줄줄이올린다연4예금시대성큼",
       "topic_id": "deposit",
       "lane": "재테크",
@@ -172,7 +262,7 @@
         "4%"
       ],
       "published_at": "2026-12-10T02:25:46+00:00",
-      "source_count": 2,
+      "source_count": 4,
       "sources": [
         {
           "name": "뉴시스",
@@ -183,108 +273,65 @@
           "name": "한국경제",
           "title": "저축은행 4%대 예금 다시 늘었다…1년 만기는 절반 넘어",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2UWQ3d1lhU29wWld3Q0d0TWdsaWFiVDcxSy1uNGp0OHE0d3R0TklqeVI2VGlKZWd4Tkk4eTZVUk4yVHNLRC1BbUhYU1pWc0VOY2RkNVRsZS1aQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "loan-5대시중은행변동형주담대금리최고659",
-      "topic_id": "loan",
-      "lane": "재테크",
-      "label": "대출·금리",
-      "status": "WATCH",
-      "score": 72,
-      "headline": "5대 시중은행 변동형 주담대 금리 최고 6.59%",
-      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
-      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
-      "money_signal": [
-        "6.59%"
-      ],
-      "published_at": "2026-12-02T05:38:25+00:00",
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "뉴스1",
-          "title": "5대 시중은행 변동형 주담대 금리 최고 6.59%",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jRXVXVVM0bWx5a0U1Rmdxbnk4OUVJT3R2U1dkZVdtcGJxUVI4X01RUF9CMXY5ZzRBcHVzQkNIU2YxWkVWYWY1Vkdqcw?oc=5"
         },
         {
-          "name": "중앙일보",
-          "title": "주담대 금리 갑자기 2%P 오른다…5년전 혼합형 대출자 괴롭다",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95ZWZ3TnA0VlN3OXhNM3labmRoNEdBOFBSZVJTRGREM3NIeHVCTXhqbUp0bXMwUWdmbWQ0WEJMR2FHTzBoUG0zS1hvZUpCWHBWRHVJMENB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "loan-nh농협은행3일비대면가계대출금리최대035p인하",
-      "topic_id": "loan",
-      "lane": "재테크",
-      "label": "대출·금리",
-      "status": "WATCH",
-      "score": 72,
-      "headline": "NH농협은행, 3일 비대면 가계대출 금리 최대 0.35%p 인하",
-      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
-      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
-      "money_signal": [
-        "0.35%"
-      ],
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "뉴시스",
-          "title": "NH농협은행, 3일 비대면 가계대출 금리 최대 0.35%p 인하",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04c3pxQl80c0NxRExtelQ3eDFxLVczcjQycWVnU2ViTWhBdjdXYUxaODc2NkVsd0FQamlCZkRTRE5Ud1pWZGFrUXFNRkE0VFA4akY1Q0xDdElaZi1xM1dYUNIBeEFVX3lxTE16SDBUdmJaQVpVZVc4eUZOcndNOHNGVUpMSTF4LUJTZ0Y1UHI1X1RSR3hYT1VwRzJscXVIUEtaRGRmZUhqeS1RbGNOdGlFQko5LXhzM0xQMlRRYlZWbWh6ajVlcE9wTi1HVEdKUU04ODNJbVR4bUFSRg?oc=5"
+          "name": "동아일보",
+          "title": "은행들 예금금리 인상 러시… 최고 年4%대 정기예금 증가",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHTUJUc1lrWlE5NE45N1JfTG5VcDZUUUlSOGRPaHBFdUw0TzhHSTdvenFRWmpoemxxWGF5UHMtZV95Tm5YZkR6bXlvUjFqdnVnSUtVRkc1UEdTUXVQQmFBMTR6a205X0M5MEZKUWxzSm50dno4VFHSAWZBVV95cUxPQ29sRXpmR2dhWTN5NDZJTElNdHdfY3h3bWF6eVRuMXJ0eVZOUkl2RFJWWWVEQ2QwdTJNNDFsQWlsQW1iLUU5VFBrdFVGWUYzcTg2OW9kZ21QeWVlLWFnSjVSVTM2dGc?oc=5"
         },
         {
-          "name": "머니투데이",
-          "title": "농협銀, 주담대 금리 0.35%P 인하…신용대 0.1%P↓",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45bThPNlNKWHVnUHdXa3NBMnMtNDNTaXlqTWxxNTlJVEN3ZWcydFlxR0hRemlCOFIwdk9NRFVqRlhSdklXWjNmY3lKamFadW12aXJ1d1NweE5ESzFvTFAycG1qdDhUUFBZMlln0gFwQVVfeXFMTzd0bV9hWURFRmZ4ZDVtaTFwakd2N0xBdElySEhaRFdIRW5SRmF4S3UtdlluSEc1TVFMdFJpemhjUVFVTjNUU2ZYZzJLQVUzT3dySHB5d3RacmxuQWJXNEpUa0FVaXdaRkJLMnQwZG44NQ?oc=5"
+          "name": "비즈워치",
+          "title": "예금금리 연 4%대 등장…목돈 짧게 맡기라는 은행들",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ERkhlUndnbllhdXpUY0VjQ0pFM3RKSmJpOXl2UHdOaVFhMERRU3RsdmhDUHY0QUtrN29lSlNPUDZ0MUZTRXZxMU9yTXQzYnIzZHA1UTBHaEtudzgwSDB2MnBQVUp4WndmbVhr?oc=5"
         }
       ]
     },
     {
-      "id": "useful_info-이대통령부동산등기데이터무료공개해야",
-      "topic_id": "useful_info",
-      "lane": "꿀팁",
-      "label": "유용정보",
-      "status": "WATCH",
-      "score": 72,
-      "headline": "이 대통령 \"부동산 등기 데이터 무료 공개해야\"",
-      "why_now": "무료 기능·설정·공식 서비스처럼 바로 적용 가능한 정보.",
-      "angle": "돈 안 들이고 바로 써먹을 수 있는 공식 서비스와 사용법",
-      "check_first": "공식 운영기관·무료 범위·회원가입 필요 여부 확인",
-      "money_signal": [],
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "MBC 뉴스",
-          "title": "이 대통령 \"부동산 등기 데이터 무료 공개해야\"",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoTlkwb3d3ZVB0ZVJ0MjV0Z210M3phVmZ1WG5lZG5uWnpRN0ZXVEFibFFHTlIyc05QdTdhMTdlY1g2NEJoempKS3plRnFrQVhvdU42WGRQUHFCaGRxQXNHU2hCOGRyUDk4Wjc0VjNaLTBneEVZVnprStIBeEFVX3lxTE11UlNnRHBiRTNuNW5RdXZ2S3dBblBZMGpyYmdQTF95QlRPQW1odUQycjhaanBXdUlKcEdEV2tLQlVaU3h4blF2aEpzbHo0QjQzOGEyTFJsMVBJNkNfQzJsU3dKLTFxZmlrS1lNbGNPZC1YMUk1UkJ4ag?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "loan-주담대위험가중치내년부터대출한도금리가달라질수있어요",
-      "topic_id": "loan",
+      "id": "pension_public-새해부터국민연금보험료또오른다월급300만원이면매달15만원",
+      "topic_id": "pension_public",
       "lane": "재테크",
-      "label": "대출·금리",
+      "label": "국민연금",
       "status": "WATCH",
       "score": 70,
-      "headline": "주담대 위험가중치 : 내년부터 대출 한도·금리가 달라질 수 있어요",
+      "headline": "새해부터 국민연금 보험료 또 오른다… 월급 300만원이면 매달 15만원",
       "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
-      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
-      "money_signal": [],
-      "published_at": "2026-12-03T08:00:00+00:00",
+      "angle": "보험료·수령액 변화가 개인 현금흐름에 미치는 영향",
+      "check_first": "국민연금공단 공식 안내 확인",
+      "money_signal": [
+        "300만원",
+        "15만원"
+      ],
+      "published_at": "2026-12-13T00:27:00+00:00",
       "source_count": 1,
       "sources": [
         {
-          "name": "네이버페이 머니스토리",
-          "title": "주담대 위험가중치 : 내년부터 대출 한도·금리가 달라질 수 있어요",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93WG81WHVIbjJsUktQd0hmZGFwS3ZFTEVkeGUzUGhkbHF2MFdMOW1VWi14N202bEpRbmhBQVRFb0o1SlNnclU4N1ZRLXNHRWdyZ1E?oc=5"
+          "name": "Chosunbiz",
+          "title": "새해부터 국민연금 보험료 또 오른다… 월급 300만원이면 매달 15만원",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdlBIU3JOemVwS1lRSzB0bzVacWU4OFpIeTNHd2tCMU1sNGN4Y2ltQ2hSZ0owV0hFRmNPcWEyUUZzT0hJa2tSYUx6a3VoeFJ4VGRjbG5EY2VNUUpZWWRpbWNnNjJldlNMaDl4S3pxYnVyTzFGcXJEVHhMcldBWWJ3RWg0TXpIOGltcGfSAZ4BQVVfeXFMTTRvWjZEVGJMdDdjZTB3ZU45NUNoa1BQMTZvbGhPOVJTdHVUMHNUbnh1TFVzMWlrNGRlX0c1RUtwdXBpR0dxa1g3R3NoZGZnRGozVndXdWhudGdSeXZmY05RSF84akc0SGlrSWxJREtuWDNtSFA1MXdPMXJDcnU4MEhPQnFhNWNoNFBBU1pteEZfWFJsY21VUWFxdEtnN0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "benefit-토스증권연금저축납입액1돌려준다3년간지원금지급",
+      "topic_id": "benefit",
+      "lane": "혜택",
+      "label": "환급·캐시백",
+      "status": "WATCH",
+      "score": 70,
+      "headline": "토스증권, 연금저축 납입액 1% 돌려준다…3년간 지원금 지급",
+      "why_now": "대상·금액·기한을 놓치면 못 받는 정보.",
+      "angle": "누가 얼마를 언제까지 신청하면 받는지",
+      "check_first": "운영기관 공식 공고에서 대상·기간·예산소진 여부 확인",
+      "money_signal": [
+        "1%"
+      ],
+      "published_at": "2026-12-04T06:56:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "title": "토스증권, 연금저축 납입액 1% 돌려준다…3년간 지원금 지급",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOamp4aGl4bW5hTHhHbVRVR050dVQ5bXZTNGFMYl9LRHhfUElodjBuYm55aFZmV0swRWpiTEpIbGZMV0VmaEpjNWlUbnlzaEpPdlVmakZyVUtqcUFqcUdqQ3hvZmJEQUN1TVltWmZTdXRSQUFoOWtiZHhzLTc2d092VkV2ejBhZ2l00gGcAUFVX3lxTFBOR3RlZEJta2czSm9QWVcwOGpoYmlxbTVBcGZfenRjRlJVVjI3VzQ0cUZGSjZGNTA4cHRneGszeHZ1WDY2T20tS1pWZk0yaXFEMm9PR0JvVFpOWFZlM1FLaWNIN0ZvTks3TEpoX3Y5UnFPZ1hxeHU1TFV1dElhdTIyNjZyTXI4UFBQYjRqOXNPdFlxaXpLZGZoT3NXeQ?oc=5"
         }
       ]
     },
@@ -355,30 +402,6 @@
       ]
     },
     {
-      "id": "deposit-우리은행주요예적금금리최대025p인상",
-      "topic_id": "deposit",
-      "lane": "재테크",
-      "label": "예적금",
-      "status": "WATCH",
-      "score": 68,
-      "headline": "우리은행, 주요 예적금 금리 최대 0.25%p 인상",
-      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "광고금리 말고 실제 세후 이자와 우대조건",
-      "check_first": "금융회사 공식 상품설명서·금융상품한눈에 확인",
-      "money_signal": [
-        "0.25%"
-      ],
-      "published_at": "2026-11-30T23:49:00+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "뉴스핌",
-          "title": "우리은행, 주요 예적금 금리 최대 0.25%p 인상",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RU3hlaVljdk9FeGNsLWNRR19uclczOElJTzZGaEUtTUNuNm1GRTRDR2tOU1dBMWtreWJ5UlFpR3BWZFdqVHgwUGsydHpyVkRqV1VWNmV0a1FDaGlE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "apptech-이마트상시로열티프로그램e리워드출시고객재방문유도",
       "topic_id": "apptech",
       "lane": "부업",
@@ -404,88 +427,88 @@
   "meta": {
     "window_days": 14,
     "refresh_policy": "daily_replace_no_repeat_7d",
-    "raw_articles": 23,
-    "shown": 16,
+    "raw_articles": 26,
+    "shown": 17,
     "topic_raw_counts": {
-      "youtube_ypp": 0,
-      "affiliate": 0,
       "tax": 0,
+      "affiliate": 0,
+      "youtube_ypp": 0,
       "apptech": 2,
       "blog_ads": 0,
-      "benefit": 3,
+      "benefit": 6,
+      "loan": 22,
+      "deposit": 31,
       "policy": 0,
-      "loan": 23,
-      "deposit": 33,
       "sns_growth": 0,
       "openai_official": 4,
       "reviewer": 5,
+      "creator_campaign": 4,
       "youtube_metrics": 0,
-      "creator_campaign": 3,
       "instagram_metrics": 0,
-      "chatgpt_update": 0,
+      "ai_creator": 1,
+      "useful_info": 6,
       "digital_tip": 1,
-      "useful_info": 7,
-      "gemini_update": 0,
-      "ai_creator": 2,
+      "chatgpt_update": 0,
       "chrome_tip": 0,
-      "claude_update": 0,
       "platform": 0,
-      "naver_creator_money": 0,
-      "youtube_shopping": 2,
-      "smartstore_seller": 0,
-      "creator_sponsorship": 0,
+      "gemini_update": 0,
+      "claude_update": 0,
       "freelance_market": 0,
+      "naver_creator_money": 0,
       "digital_product": 0,
+      "creator_sponsorship": 0,
+      "smartstore_seller": 0,
       "instagram_reels_metrics": 0,
+      "youtube_shopping": 1,
       "youtube_shorts_metrics": 0,
-      "naver_blog_metrics": 0,
       "youtube_channel_metrics": 0,
-      "threads_growth": 0,
+      "naver_blog_metrics": 0,
       "beauty_reviewer": 0,
+      "threads_growth": 0,
       "food_reviewer": 0,
       "tiktok_metrics": 0,
       "tech_reviewer": 0,
       "x_account_metrics": 0,
-      "travel_reviewer": 1,
-      "app_beta_reviewer": 1,
       "creator_ambassador": 5,
-      "ai_coding": 0,
+      "app_beta_reviewer": 1,
+      "travel_reviewer": 2,
       "ai_video_tools": 0,
-      "ai_search": 0,
-      "ai_image_tools": 1,
+      "ai_coding": 0,
+      "ai_agents": 4,
       "youtube_analytics_official": 1,
-      "ai_agents": 6,
-      "korean_ai": 0,
+      "ai_image_tools": 1,
+      "ai_search": 0,
       "productivity_tip": 0,
-      "pc_tip": 0,
+      "korean_ai": 0,
       "public_data_tip": 0,
-      "mobile_tip": 1,
       "travel_tip": 0,
+      "mobile_tip": 1,
+      "pc_tip": 0,
+      "local_currency": 0,
       "privacy_tip": 0,
       "telecom_discount": 0,
       "energy_support": 0,
-      "local_currency": 0,
       "employment_support": 0,
       "education_support": 0,
-      "card_benefit": 0,
-      "isa_change": 1,
-      "bank_product": 1,
       "mortgage_policy": 0,
-      "family_benefit": 0,
-      "smallbiz_money": 0,
+      "card_benefit": 0,
       "pension_tax": 1,
-      "youtube_policy": 0,
+      "family_benefit": 0,
+      "isa_change": 1,
       "tax_refund": 2,
-      "pension_public": 0,
+      "smallbiz_money": 0,
+      "pension_public": 1,
       "instagram_platform": 0,
+      "youtube_policy": 0,
+      "bank_product": 2,
       "threads_platform": 0,
       "x_platform": 0,
-      "naver_platform": 0,
       "coupang_platform": 0,
-      "youtube_shop_affiliate": 4,
+      "naver_platform": 0,
+      "youtube_money_change": 10,
+      "youtube_shop_affiliate": 3,
       "ai_product_news": 2,
-      "creator_commerce": 2,
-      "youtube_money_change": 9
+      "creator_commerce": 1
     },
     "errors": []
   }
