@@ -1,79 +1,504 @@
 {
-  "generated_at": "2026-12-18 14:53 KST",
+  "generated_at": "2026-12-19 14:41 KST",
   "counts": {
-    "부업": 0,
-    "재테크": 0,
-    "혜택": 0,
-    "SNS분석": 1,
-    "리뷰어": 0,
-    "AI": 2,
-    "꿀팁": 0,
+    "부업": 1,
+    "재테크": 7,
+    "혜택": 1,
+    "SNS분석": 0,
+    "리뷰어": 3,
+    "AI": 6,
+    "꿀팁": 1,
     "플랫폼": 0
   },
   "items": [
     {
-      "id": "youtube_analytics_official-version10oftheweeklyreferencesreportforcon",
-      "topic_id": "youtube_analytics_official",
-      "lane": "SNS분석",
-      "label": "YouTube Analytics 공식",
+      "id": "reviewer-보은신활력서포터즈모집월최대50만원",
+      "topic_id": "reviewer",
+      "lane": "리뷰어",
+      "label": "체험단·리뷰어",
       "status": "NOW",
-      "score": 92,
-      "headline": ", version 1.0 of the weekly references report for content owners ( content_owner_active_references_a1 ) is deprecated and has been replaced by Version 1.1 ( content_owner_active_re",
-      "why_now": "계정 지표·알고리즘 변화라 운영 방식에 바로 반영 가능.",
-      "angle": "조회수·engaged views·Analytics 지표 변경이 채널 성과 해석에 미치는 영향",
-      "check_first": "YouTube Analytics 공식 변경이력과 Help 문서에서 YPP·수익 영향 확인",
-      "money_signal": [],
-      "published_at": "2027-01-15T00:00:00+00:00",
+      "score": 96,
+      "headline": "보은 신활력 서포터즈 모집…월 최대 50만원",
+      "why_now": "신청·선정·제공 조건이 있는 실제 참여 기회.",
+      "angle": "누가 신청할 수 있고 무엇을 제공받으며 후기 의무가 무엇인지",
+      "check_first": "브랜드·운영사 공식 모집 페이지 확인",
+      "money_signal": [
+        "50만원"
+      ],
+      "published_at": "2026-12-19T02:00:17+00:00",
       "source_count": 1,
       "sources": [
         {
-          "name": "YouTube Analytics 공식",
-          "title": ", version 1.0 of the weekly references report for content owners ( content_owner_active_references_a1 ) is deprecated and has been replaced by Version 1.1 ( content_owner_active_re",
-          "url": "https://developers.google.com/youtube/analytics/revision_history"
+          "name": "뉴시스",
+          "title": "보은 신활력 서포터즈 모집…월 최대 50만원",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qNlZzajdtc1lRNC1GYlpmWFBkeDJ0N0xuT2tGYXRQRWkxTTRBMm5Odkx4WG8wYjFnQUJxdVZqYlFkS0RtaUItbGdRWjdKejR0c0MtQmp3eEdWODJsRml6bnRzYVpwUXdPUC10UUJPdWdLcjk3MEZscdIBeEFVX3lxTE5qNlZzajdtc1lRNC1GYlpmWFBkeDJ0N0xuT2tGYXRQRWkxTTRBMm5Odkx4WG8wYjFnQUJxdVZqYlFkS0RtaUItbGdRWjdKejR0c0MtQmp3eEdWODJsRml6bnRzYVpwUXdPUC10UUJPdWdLcjk3MEZscQ?oc=5"
         }
       ]
     },
     {
-      "id": "openai_official-olliveaikeepsagentsincheckwiththedecisions",
+      "id": "openai_official-introducinggptlive12withfullduplexvideo",
       "topic_id": "openai_official",
       "lane": "AI",
       "label": "OpenAI 공식",
-      "status": "PICK",
-      "score": 82,
-      "headline": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "status": "NOW",
+      "score": 94,
+      "headline": "Introducing GPT-Live-1.2 with full-duplex video",
       "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
       "angle": "공식 업데이트 중 실제 써볼 기능과 기존 작업 흐름 변화",
       "check_first": "공식 원문에서 출시일·대상 요금제·지역 제한 확인",
       "money_signal": [],
-      "published_at": "2026-12-14T00:00:00+00:00",
+      "published_at": "2026-12-18T08:00:00+00:00",
       "source_count": 1,
       "sources": [
         {
           "name": "OpenAI 공식",
-          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
         }
       ]
     },
     {
-      "id": "openai_official-perplexitybuildsandsecuresaisearchwithcode",
-      "topic_id": "openai_official",
-      "lane": "AI",
-      "label": "OpenAI 공식",
-      "status": "PICK",
-      "score": 82,
-      "headline": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
-      "angle": "공식 업데이트 중 실제 써볼 기능과 기존 작업 흐름 변화",
-      "check_first": "공식 원문에서 출시일·대상 요금제·지역 제한 확인",
-      "money_signal": [],
-      "published_at": "2026-12-08T08:00:00+00:00",
+      "id": "creator_ambassador-서울시청년시정서포터즈모집4주근무에151만원",
+      "topic_id": "creator_ambassador",
+      "lane": "리뷰어",
+      "label": "브랜드 앰배서더",
+      "status": "NOW",
+      "score": 89,
+      "headline": "서울시, 청년 시정 서포터즈 모집…4주 근무에 151만원",
+      "why_now": "신청·선정·제공 조건이 있는 실제 참여 기회.",
+      "angle": "활동기간·제공혜택·필수 콘텐츠 수를 정리",
+      "check_first": "브랜드 공식 캠페인 페이지 확인",
+      "money_signal": [
+        "151만원"
+      ],
+      "published_at": "2026-12-08T21:00:04+00:00",
       "source_count": 1,
       "sources": [
         {
-          "name": "OpenAI 공식",
-          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+          "name": "연합뉴스 한민족센터",
+          "title": "서울시, 청년 시정 서포터즈 모집…4주 근무에 151만원",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkX3ctVjVwWVAtOWFaaWhGMldYRmR0OTU5aEtQTS1WV2Q0bm53bWljYjZYbkV3VXliS3E3STdRUk1sN2hvVTlJVDFWLVhZcTZ1QXRrREF4TVYwUzFvbEtVWUpFZWpjbHE0OERvWGtHOWp3YmZY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bank_product-우리은행13억맡기면이자4vip정기예금출시",
+      "topic_id": "bank_product",
+      "lane": "재테크",
+      "label": "은행 상품",
+      "status": "WATCH",
+      "score": 75,
+      "headline": "우리은행, 1~3억 맡기면 이자 4% 'VIP 정기예금' 출시",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "우대조건 충족 시 실제 세후 이자",
+      "check_first": "은행 공식 상품설명서 확인",
+      "money_signal": [
+        "4%"
+      ],
+      "published_at": "2026-12-10T01:26:10+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "우리은행, 1~3억 맡기면 이자 4% 'VIP 정기예금' 출시",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56b2RERVpqSlRCZEM5YVk0Mk41eVdKQkJwV3V5bUd1Y1JjR0lUWG5HVzd1aUw1aVBaMmJvZ05XOGJFZGZKQ2xJdk84ellUb0JWVnlOMXRIN2FpTDlvdm9Da9IBeEFVX3lxTE9YYmhqUUVZR3VwQmZwd1lFSm40YWlRWlA2YXhUdThpMzdGNVdZTjhIbkN5M2lnU0VudmVUQko0Ml9ENURWcmtiTWx3b1BGUVFhdHdHQjRwUVJRTDRPNmxwX1JQdFg1bnFPS205WVE5R0VuUkpSUmU4UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "app_beta_reviewer-카페리로중국여행sns홍보인천항카페리여행체험단모집",
+      "topic_id": "app_beta_reviewer",
+      "lane": "리뷰어",
+      "label": "앱 베타테스터",
+      "status": "WATCH",
+      "score": 75,
+      "headline": "'카페리로 중국 여행·SNS 홍보'…인천항 카페리 여행체험단 모집",
+      "why_now": "신청·선정·제공 조건이 있는 실제 참여 기회.",
+      "angle": "무료 테스트·리워드·피드백 조건을 정리",
+      "check_first": "서비스 공식 모집 공지 확인",
+      "money_signal": [],
+      "published_at": "2026-12-08T07:41:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "뉴스핌",
+          "title": "'카페리로 중국 여행·SNS 홍보'…인천항 카페리 여행체험단 모집",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hVTlCcmhXN2NyQkZvaEN2YzNYQ0p4X19zOGowV1B5TDdDOXdtdnluZGx0Vlc3VW9ndnduMWVaWWZiZGtqb0M5RTJvWEFuRjFzQzJmNzNoNDB5LThr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "deposit-은행예적금금리줄줄이오른다농협은행도015p인상",
+      "topic_id": "deposit",
+      "lane": "재테크",
+      "label": "예적금",
+      "status": "WATCH",
+      "score": 74,
+      "headline": "은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "광고금리 말고 실제 세후 이자와 우대조건",
+      "check_first": "금융회사 공식 상품설명서·금융상품한눈에 확인",
+      "money_signal": [
+        "0.15%"
+      ],
+      "published_at": "2026-12-18T01:04:00+00:00",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbXhBQURpQ1haeWN5R0dUX2t3Zk90UnlTTGtuR19aSXRNWDBVVXkzZjlpd1o5SjV5cXpjeTYxakxma2ZtOVU0eG1lSjFmUUNZQlFfZ3U1cDNzNEHSAWBBVV95cUxOeUdWREJZbk5GaVlZY3djTzJGVGNGek9lcGs2REdEQVpjOGFqbWI1VXRrcjlKRzdRdC1heG9yc2JuMlp0ZEttTktabmw2Tm0xX0FxMWdBQ09nbEE0QkdaNW4?oc=5"
+        },
+        {
+          "name": "뉴시스",
+          "title": "은행권 예·적금 금리 인상 행렬…NH농협은행, 0.15%p 올려",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CQmc2eDhja0xQcXQyZEFxaG9QTG5lMVlxUllaR0FocS0xWkFOOXdaenYzZXNVM1RiMFVGTE02YnNvLWcyZFRYWmFsTFRzdHpRSlZja1pJSUpRYWFXSXUtT9IBeEFVX3lxTFBiandkRlZtX0dBNDd1Y0RYRUF6OE9YQ1dEVWdNXzZGTnI0aktLZzVINGhrWDJsaWhMSUkxdVdzQlRFbWNYSUlfTjNlcERCLXFTMFZFbXFudHpWd0N5NmpvMUktS3JDLWFxRjQ4S2ItOGxfQnhlTmR1Ug?oc=5"
+        },
+        {
+          "name": "서울경제",
+          "title": "은행권 예적금 금리 잇따라 인상…농협은행도 0.15%P 올려",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JZDZzNkpGSDFUSDU2SFZybGJDOGFnMzd4MXk4ZWxBOXRQQXBFTFVCUUtCMUtRV2p6dDdjbm52eExwaVFkVER0WHVXajRCWXF2dmfSAVNBVV95cUxNQnJCbDFKZS1yZzdQU0p6WnBTYk9YZC1LZW5fZGdoX3dCZmlBQm8zQXVxM0JFX25ialNWeEp2LUxyQ2lmRG9SUWpmRkxhUzNNRWd3VQ?oc=5"
+        },
+        {
+          "name": "디지털데일리",
+          "title": "농협은행, 예·적금 금리 0.15%p 인상…은행권 수신 경쟁 본격화",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80VHM4bllmWFZ1R0NaeExFZ1dMUEpLS2VyTWNVMTl6UGZFeERTdmlxZ1ZPWE5XMndWdjR5QVVJNFJXZGhjaExJeG9GRDNiUWZsamsyYmxYSkdiWFlIaTI5aGZNOWg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "deposit-2보ecb올해세번째금리인상예금금리연275",
+      "topic_id": "deposit",
+      "lane": "재테크",
+      "label": "예적금",
+      "status": "WATCH",
+      "score": 74,
+      "headline": "[2보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "광고금리 말고 실제 세후 이자와 우대조건",
+      "check_first": "금융회사 공식 상품설명서·금융상품한눈에 확인",
+      "money_signal": [
+        "2.75％"
+      ],
+      "published_at": "2026-12-17T13:35:52+00:00",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "[2보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4dVhrVFpPbzk3dEItWUZ5SEplbGpzTUR6WUUwVWF4b2ZvSXhZa1NLdjV3UTZOeVBNNzFHdHh4cG4yd3VHQUUtWWo1d3FCOFcwbzkwN3R1Qm43dWfSAWBBVV95cUxPLVJrekYxUzZ2NjljYVpTRVJkeVNZeDgtRG0wdmVFT1ItOXIzTlZmcTV1YkFlYVFnNVdSazF2aEE4NUhZUXZDcjNIYlJ3OWpRajNMcDZuNDktYlJZc2NITGw?oc=5"
+        },
+        {
+          "name": "뉴시스",
+          "title": "ECB, 올해 세 번째 금리 인상…예금금리 연 2.75%(종합)",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GMlMzX3Y5V1h4TGcxMUhrMTljeVRhcHI3V0NldDYyX1FYejQyYmFkRmRWd2pJZ1VKNzFPRUJIWVB3RkRSeFZSTVg0YldvdVJ6TUZ4R0gtUnM2dUhsQnpsbtIBeEFVX3lxTE0wTTVsc0NDRlNLOWlLVTlDUFpDcC03M2xPR1JNbUxvZjBTemRncUJ6VFc5QkVJRjVQZ0lBLTZzQ2tWZGdIVFlsaGZuZENwajZidXZucUZQZ3U3RFBHcjBoTmtaMWhVREx6enpCVTNVbTlNd1d3V0lycQ?oc=5"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RTmp3dXpOTVRsZEVxZE1ZZVF2Y29DMVRUaVVWbEhxdFlXYmNVd2pPVXg4cGlEVk5ZcGNxZFVreUF1RGZ3azBidXJpNGM0REpSd09zM2d5VUxYNzA?oc=5"
+        },
+        {
+          "name": "한국경제",
+          "title": "ECB, 정책금리 인상…예금금리 연 2.75%",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHSi00VnlaRmlYdUFsSEpmRXNIWlgzRFlqR1ppcG9GS2VJQXRFYTFxWWpGLTRBNjN1bWsyaDhVbFVVdXM4a0NRbGRhcEdBSmJvb3daTmF3OUplUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "deposit-신한은행정기예금금리최고050p인상",
+      "topic_id": "deposit",
+      "lane": "재테크",
+      "label": "예적금",
+      "status": "WATCH",
+      "score": 74,
+      "headline": "신한은행, 정기예금 금리 최고 0.50%p 인상",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "광고금리 말고 실제 세후 이자와 우대조건",
+      "check_first": "금융회사 공식 상품설명서·금융상품한눈에 확인",
+      "money_signal": [
+        "0.50%"
+      ],
+      "published_at": "2026-12-10T00:00:49+00:00",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "신한은행, 정기예금 금리 최고 0.50%p 인상",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzNi1hQTdxRFNaLURNUDNUeFVURDR5T1NKdFZWMlZacFdkLWpFWkxyVEItaGllY2RUcEQ3aTBQNUlXaTgtODEzRmE5eGZnc0o1eWdIdXZGMm9ETVXSAWBBVV95cUxNbWhwSFkzYXBPVE94YXlhMnBHUDZKN0ctd04yZ3YyR3NZZTBJbW5oOEl3aU5KaTR3dW5TOGZJMTB0SmNJVmM3QTE1cC1TUUFFX0RvU3Y2Mm8yQWU0UUtFOWE?oc=5"
+        },
+        {
+          "name": "뉴스1",
+          "title": "농협은행, NH올원e예금 금리 0.1%p 인상…최고 금리 3.75%",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFbTU2cVQwRnJfRzF1YVRkZ05PN0EyV0tRbzBuZ3pfTmRGaU80Xy0xY1dCbzBibkxtc0s5MU5wZ2MzR2M2WF85bTRlb3ZVbmRNWnpJ?oc=5"
+        },
+        {
+          "name": "뉴시스",
+          "title": "NH농협은행, 비대면 정기예금 금리 0.1%p 인상",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSQUpFSTI4blkyOE0yX2pSSENseldFOHZPTUJDcnJnekVKNGVwdjRULWxJa2F6SFhvWHJRRWVrZU1JN3U5cGw0amd4ank1YVF6RldpQmFKTXZYNTJheU9GM9IBeEFVX3lxTE0xMXB0QV9XNUl4RE9YekNvM0JydE45dHgxbXhDejQ0WExVR1BnN3VlODJDSkd4a1VqMVoxQTJaSkdLaEJwNzFqSTdlTVdnc2NKcWs1ZGxiX3MyQ1VhVEtFTmR5RWxtR193U2F1WkxHMkdqNnhNbDhTdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "benefit-성주군전군민에민생안정지원금20만원지급",
+      "topic_id": "benefit",
+      "lane": "혜택",
+      "label": "환급·캐시백",
+      "status": "WATCH",
+      "score": 74,
+      "headline": "성주군, 전 군민에 '민생안정지원금' 20만원 지급",
+      "why_now": "대상·금액·기한을 놓치면 못 받는 정보.",
+      "angle": "누가 얼마를 언제까지 신청하면 받는지",
+      "check_first": "운영기관 공식 공고에서 대상·기간·예산소진 여부 확인",
+      "money_signal": [
+        "20만원"
+      ],
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "성주군, 전 군민에 '민생안정지원금' 20만원 지급",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xbnczZjFkRGFydExCYTJYQmI5RXVfMDNjdFRXbmQ4cDlsTEZ5WlY5d2JNdzV4Q2Y4R1pXbHhvbXRVNGRWU2QxUnN3ZmMtcm1NNXhBYVkxQmJKU0XSAWBBVV95cUxQTE5vdTFRR0t1Z1l6S3g2cWZSRlE2dzk4QmJuN3oxVlNkV21fOUxBXzN1MXNEcWc3bXdTV3l1cThOSXZTZWtISWFEQW1LU09LSzZ3QkFGM3U4NWEtNDhQczc?oc=5"
+        },
+        {
+          "name": "서울신문",
+          "title": "성주군, 전 군민에 ‘민생안정지원금’ 20만원 지급…내년 설 명절 무렵",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hNHVuY0RNUEszU2J0bXVRVUZScWNsa1lDam83RGc5Wm84SVJaV3A0dUJvQTVkWUd0TWlqVnIxOUE4eGR5ODBVNTJybTBhWUcwNXgwNXFpOGRRNG8tcm9zYnFCemxNcGlRUTBYYUhvVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "creator_commerce-안목자본돈된다카페24크리에이터커머스수익화시동",
+      "topic_id": "creator_commerce",
+      "lane": "부업",
+      "label": "크리에이터 커머스",
+      "status": "WATCH",
+      "score": 72,
+      "headline": "'안목자본' 돈 된다…카페24, 크리에이터 커머스 수익화 시동",
+      "why_now": "실제 수익 구조나 정산 조건에 연결되는 변화.",
+      "angle": "콘텐츠에서 구매·예약으로 이어지는 실제 수익구조",
+      "check_first": "플랫폼 공식 제휴조건·수수료·정산주기 확인",
+      "money_signal": [],
+      "published_at": "2026-12-18T03:59:12+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "'안목자본' 돈 된다…카페24, 크리에이터 커머스 수익화 시동",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uTFM1a3ZFXzUtbGMxbHhCN0ZCNzlfb1hCMnBQY2s0SVZsMms3WG9rUWF2OHM3djhlLTUzOTE3YkdTd2ZYS2pqSzZoNWxqYi11dzhTRV9qZGlGOWZFQnlJcNIBeEFVX3lxTE5VamVvR1Y1Q0tIWVpzbFJ4TEZUQWlHaUh6Z3lCZnBnMEpwSTF3dWZXc3c2Wnh5SENSTlJFLU9ENGg5SkVqR3FFMmxpN2RHdWdQX2hLYzE5S2Vydm1rd3lKUEdpc2pyRlFXcDc0TkVzV3F2WDVhMWVuOQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ai_product_news-구글개인용ai에이전트무료공개한국등4개국우선출시",
+      "topic_id": "ai_product_news",
+      "lane": "AI",
+      "label": "AI 신제품",
+      "status": "WATCH",
+      "score": 72,
+      "headline": "구글, 개인용 AI 에이전트 무료 공개…한국 등 4개국 우선 출시",
+      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
+      "angle": "새 AI 제품·기능이 실제 업무나 콘텐츠 제작에 쓸 만한지",
+      "check_first": "회사 공식 발표에서 출시일·요금·사용 가능 지역 확인",
+      "money_signal": [],
+      "published_at": "2026-12-14T17:00:01+00:00",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "구글, 개인용 AI 에이전트 무료 공개…한국 등 4개국 우선 출시",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSb0dnc0NKZ3pTWUp5VTJsd3NxTy1ZMkZuamVMV0NNc3dDT1RYVzdKSGJqOTE0ZnVpNFZ5djlEaTQ5NENqZlRFdlEyNVpSMllxYjVwX2l2UndGZDDSAWBBVV95cUxNQW1SM3g4WktUcjZwczBRWGNQWnhuSHJ2eG5xVmt3SXdxYkNTYlhISjhnRmZXRHlEWDIxQi04LVlYaHdQUkVhaU5qYTNuUWRVOFJJTm9zQ2w3NE1DbFkyWXk?oc=5"
+        },
+        {
+          "name": "뉴시스",
+          "title": "비행기 연착까지 먼저 알려준다…구글 AI 비서, 한국 무료 출시",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YTFRWmY4OXJIM1A5TXVZeFljS21CdFRDVUJaSDZBQUNrYnJyUU1iYTJBU2JRckV3SlA5OF95dGowSTgtM0Rjbkh3UnYyTnk5V3p0a2MzYkJQNFVBakh2QdIBeEFVX3lxTE1tUUxQNm56Y0FQazkyemJtQUNqNld6eXk2bE4xSGNqaHg5YWtSY3QxOUl2ODdtT1NfTFdvOWV0Sk4tdXU0SHA1UXFFTk5hRTBrNElkQU9OTlp0cU9jWnBRR0pkbVgzT09CTFFwNkc0SmtLRm5IZjhwZg?oc=5"
+        },
+        {
+          "name": "이데일리",
+          "title": "구글·오픈AI 'AI 비서' 승부수…제미나이 에이전트 한국 출시",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmU2QXQ0VTc5Rllzd1pFenlWNjdxM3lqNDVsMUNUam1qclhlcW53VkNtUl9kQ3VyY1VPM1BMR0JpdE9jYXlsMjdQQnUxSUNkc2hqLThFOC1MNmdKQnE1UlJTZHhZVHJYVE5idEFVZmZKRTIzNFU2V1VGa1RYMy1TUw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bank_product-연38예금에5000억몰렸다은행권고금리특판완판행진",
+      "topic_id": "bank_product",
+      "lane": "재테크",
+      "label": "은행 상품",
+      "status": "WATCH",
+      "score": 72,
+      "headline": "연 3.8% 예금에 5000억 몰렸다…은행권 고금리 특판 '완판 행진'",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "우대조건 충족 시 실제 세후 이자",
+      "check_first": "은행 공식 상품설명서 확인",
+      "money_signal": [
+        "3.8%"
+      ],
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "연 3.8% 예금에 5000억 몰렸다…은행권 고금리 특판 '완판 행진'",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTRHBfSUlSaXZvQzZXU3dYNV9KVGE0ZXBNdS1SR0lobUp3bG54VUZrc29QbHV2c3Nrd0JVYUM4T0hvVU1YcWR5cHAyNld6RTZpZEV4STEtNll0UEU1VXdFcNIBeEFVX3lxTFBxanE3SHAtNzQ5MGRWOEFsdGlmWUQzUkNKNTNwLUNGUUNtX1FXc3NKY1h2NXlFMFlaZVRGcTBSWXYtX2RjN2N5X2JZcHB5dTFZeGlqc0JYa2dvQTZxcTRwNzBCNE1CZ0tqVXI0ZzBRUW1RRDBSY19OMw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ai_image_tools-ai모델개방성시장집중도역u자형관계ai기업생태계선점경쟁",
+      "topic_id": "ai_image_tools",
+      "lane": "AI",
+      "label": "AI 이미지",
+      "status": "WATCH",
+      "score": 71,
+      "headline": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
+      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
+      "angle": "썸네일·광고 이미지 제작에 바로 쓸 기능",
+      "check_first": "공식 요금·상업이용·저작권 정책 확인",
+      "money_signal": [],
+      "published_at": "2026-12-18T23:43:49+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "전자신문",
+          "title": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5seDIxSVBCS3BLaXp6bnZIV2dXMnAtMnlGOUJLOWNxNEF0WW1CM2xhamxqa05HQWw4MXZLaXNyUWEtQm5vNDFWaElLYlluZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "loan-돈more싼금리찾아변동형했더니고정형보다비싸진주담대",
+      "topic_id": "loan",
+      "lane": "재테크",
+      "label": "대출·금리",
+      "status": "WATCH",
+      "score": 69,
+      "headline": "[돈MORE]싼 금리 찾아 변동형 했더니…고정형보다 비싸진 주담대",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
+      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
+      "money_signal": [],
+      "published_at": "2026-12-19T03:00:03+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "비즈워치",
+          "title": "[돈MORE]싼 금리 찾아 변동형 했더니…고정형보다 비싸진 주담대",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16cDRDcXNhVEYxekp3YzJMbEpOMWhZOE9kOGdRYjlEREJFQlZKNlRmXzR3VGxQeXFEVjNPelNmNTVlVWR6NVJXRjhtNTNEbDQzMnNaajNrSVY0RTdFcElwbTB0aDk1dlU0MkpJ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "loan-6개월만에대출금리084p뛰었다변동금리차주덮친이자충격",
+      "topic_id": "loan",
+      "lane": "재테크",
+      "label": "대출·금리",
+      "status": "WATCH",
+      "score": 69,
+      "headline": "6개월 만에 대출금리 0.84%P 뛰었다…변동금리 차주 덮친 이자 충격",
+      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
+      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
+      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
+      "money_signal": [
+        "0.84%"
+      ],
+      "published_at": "2026-12-18T07:12:03+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "중앙일보",
+          "title": "6개월 만에 대출금리 0.84%P 뛰었다…변동금리 차주 덮친 이자 충격",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmNWZuT2xhdTB4MmQyR050MG1LX0VyNko2STVJU0JpS3ZUdzR4cy1weE5yVzBNQWFVdmNkYmN1NTdDMms3QVdFWndhNExlZHlJTjFreUFn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ai_agents-구글도ai에이전트본격화제미나이에이전트미니출시",
+      "topic_id": "ai_agents",
+      "lane": "AI",
+      "label": "AI 에이전트",
+      "status": "WATCH",
+      "score": 69,
+      "headline": "구글도 AI에이전트 본격화…'제미나이 에이전트'·'미니' 출시",
+      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
+      "angle": "반복 업무를 실제로 어디까지 자동화할 수 있는지",
+      "check_first": "공식 문서의 권한·요금·지원 도구 확인",
+      "money_signal": [],
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "구글도 AI에이전트 본격화…'제미나이 에이전트'·'미니' 출시",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzQmZEVlRpRGNUaVRNUjhzQ2FiLVpBUXFaaUFobERGMXBrMDhDT1lGUlcyd3piT1ZvR2R3amlKdmRFT3hEbVJMTVFMRzhjOFdIVGQxTVJrVVJZRDjSAWBBVV95cUxOOVYxQlBGUkZhVUNtWXVBQXo1cUJiaWJIaFJadnR5cVZaeHBfYTZiNVlPNnVUMkV2X3ZXcmpHSGZVTlZSYU5UYkRKTC1EbEtrdjRWc0ZfNFJTTnhLYThJUTU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ai_product_news-전국민무료ai시대열린다14일모두의ai첫공개",
+      "topic_id": "ai_product_news",
+      "lane": "AI",
+      "label": "AI 신제품",
+      "status": "WATCH",
+      "score": 69,
+      "headline": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
+      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
+      "angle": "새 AI 제품·기능이 실제 업무나 콘텐츠 제작에 쓸 만한지",
+      "check_first": "회사 공식 발표에서 출시일·요금·사용 가능 지역 확인",
+      "money_signal": [],
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xbUtTdTlUUERkaGxzZ0pxRTNxSmpkdzV5VFg4OFRsekJJVXdpSDN4SllKb3R1WWQ2SUNYMDlGRlB1RGM3aE1UOXM2U3JVTzJUaWhBeGI4bFhFSWvSAWBBVV95cUxQbWs1VVFtUGl6NjFjV0FaS2pYNGpkYTF0YU94RktGdFA4QVJoVUVxanpRLTlYNDRWVFBzQmlRenBHbEl6OVlpNC15X3ZxNTN5enVvZWM1QWk1Mmc1akxPU0Y?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "mobile_tip-아이폰에이런기능이일상편의높이는ios숨은설정11선",
+      "topic_id": "mobile_tip",
+      "lane": "꿀팁",
+      "label": "스마트폰 꿀팁",
+      "status": "WATCH",
+      "score": 68,
+      "headline": "아이폰에 이런 기능이?…일상 편의 높이는 iOS 숨은 설정 11선",
+      "why_now": "무료 기능·설정·공식 서비스처럼 바로 적용 가능한 정보.",
+      "angle": "바로 켜거나 바꿔서 시간·돈을 아끼는 설정",
+      "check_first": "Apple·Samsung 공식 지원문서 확인",
+      "money_signal": [],
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "디지털투데이",
+          "title": "아이폰에 이런 기능이?…일상 편의 높이는 iOS 숨은 설정 11선",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LUkJQYVBLWEhQUlBDenYxU05ON0FCMzRWb3BDOWN0dkEtaFJKRktNd2pVdnlpaUFmYjc4bXlkV25mWWFWaEJOV0IzbGNDZDlsR3V3Rk5nbHJMakNzMkx0SG1GbHg2d1BNRDYwMHFfeFNTeXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ai_product_news-말이끝나기도전에컴퓨터가움직인다오픈ai스카이다이브출시",
+      "topic_id": "ai_product_news",
+      "lane": "AI",
+      "label": "AI 신제품",
+      "status": "WATCH",
+      "score": 67,
+      "headline": "말이 끝나기도 전에 컴퓨터가 움직인다…오픈AI, ‘스카이다이브’ 출시",
+      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
+      "angle": "새 AI 제품·기능이 실제 업무나 콘텐츠 제작에 쓸 만한지",
+      "check_first": "회사 공식 발표에서 출시일·요금·사용 가능 지역 확인",
+      "money_signal": [],
+      "published_at": "2026-12-15T01:12:00+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "동아일보",
+          "title": "말이 끝나기도 전에 컴퓨터가 움직인다…오픈AI, ‘스카이다이브’ 출시",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlTkN1aFZmNGEtdDVQQTF6dUxuUGdiZkdUUk5XMi1UeU10Tzlsd3dJb2dXNnpMM0ZIWDlhZjQwcmdqQ1NGU1lJWXNPbDQtZm92WWNTZ0huc0FjR3BYTklqWTNhdzd6Q2F6YmdGZndqQdIBZkFVX3lxTFAyVWZ6aHJzYlloOXpnYWg5QlVQNTBjbThQQXo2R0FJWl9qTnZoUW5CeUgwUUctSzhoakVqQ190Rlg1X25uTVJGSV9XSW5xZDF6eGF1TVFCOWVMZTZ6OVBvY0ZMMG82Zw?oc=5"
         }
       ]
     }
@@ -81,167 +506,94 @@
   "meta": {
     "window_days": 14,
     "refresh_policy": "daily_replace_no_repeat_7d",
-    "raw_articles": 3,
-    "shown": 3,
+    "raw_articles": 54,
+    "shown": 19,
     "topic_raw_counts": {
-      "youtube_ypp": 0,
-      "affiliate": 0,
-      "policy": 0,
-      "apptech": 0,
-      "loan": 0,
-      "blog_ads": 0,
-      "benefit": 0,
-      "openai_official": 3,
-      "sns_growth": 0,
       "tax": 0,
-      "deposit": 0,
-      "reviewer": 0,
-      "ai_creator": 0,
-      "creator_campaign": 0,
-      "useful_info": 0,
-      "youtube_analytics_official": 1,
-      "chatgpt_update": 0,
+      "youtube_ypp": 0,
+      "apptech": 0,
+      "affiliate": 0,
+      "blog_ads": 0,
+      "benefit": 3,
+      "deposit": 43,
+      "sns_growth": 0,
+      "loan": 17,
+      "policy": 0,
+      "openai_official": 4,
+      "reviewer": 3,
       "instagram_metrics": 0,
-      "platform": 0,
-      "digital_tip": 0,
+      "creator_campaign": 2,
       "youtube_metrics": 0,
+      "digital_tip": 2,
+      "ai_creator": 2,
+      "chatgpt_update": 0,
+      "platform": 1,
+      "useful_info": 6,
       "gemini_update": 0,
-      "naver_creator_money": 0,
-      "claude_update": 0,
-      "freelance_market": 0,
       "youtube_shopping": 0,
       "chrome_tip": 0,
-      "creator_sponsorship": 0,
+      "naver_creator_money": 0,
       "smartstore_seller": 0,
+      "freelance_market": 0,
       "digital_product": 0,
-      "youtube_shorts_metrics": 0,
-      "tech_reviewer": 0,
-      "threads_growth": 0,
-      "youtube_channel_metrics": 0,
+      "creator_sponsorship": 0,
+      "claude_update": 0,
       "instagram_reels_metrics": 0,
+      "youtube_shorts_metrics": 0,
+      "youtube_channel_metrics": 0,
+      "naver_blog_metrics": 0,
       "beauty_reviewer": 0,
-      "x_account_metrics": 0,
+      "threads_growth": 0,
+      "tech_reviewer": 0,
       "food_reviewer": 0,
       "tiktok_metrics": 0,
-      "naver_blog_metrics": 0,
-      "travel_reviewer": 0,
-      "creator_ambassador": 0,
+      "x_account_metrics": 0,
+      "travel_reviewer": 2,
+      "creator_ambassador": 4,
+      "app_beta_reviewer": 1,
+      "youtube_analytics_official": 1,
       "ai_coding": 0,
-      "app_beta_reviewer": 0,
       "ai_video_tools": 0,
-      "ai_agents": 0,
       "ai_search": 0,
+      "ai_image_tools": 2,
+      "ai_agents": 9,
       "korean_ai": 0,
-      "ai_image_tools": 0,
-      "pc_tip": 0,
-      "public_data_tip": 0,
-      "mobile_tip": 0,
-      "privacy_tip": 0,
       "productivity_tip": 0,
-      "local_currency": 0,
+      "pc_tip": 0,
       "energy_support": 0,
-      "employment_support": 0,
-      "travel_tip": 0,
+      "public_data_tip": 0,
+      "privacy_tip": 0,
+      "mobile_tip": 2,
+      "local_currency": 0,
       "telecom_discount": 0,
+      "travel_tip": 0,
+      "employment_support": 0,
+      "education_support": 0,
+      "bank_product": 3,
+      "isa_change": 1,
+      "mortgage_policy": 0,
       "card_benefit": 0,
       "family_benefit": 0,
-      "smallbiz_money": 0,
-      "education_support": 0,
       "pension_tax": 0,
-      "tax_refund": 0,
-      "isa_change": 0,
-      "bank_product": 0,
+      "tax_refund": 1,
+      "smallbiz_money": 0,
       "youtube_policy": 0,
       "pension_public": 0,
-      "mortgage_policy": 0,
+      "threads_platform": 0,
       "naver_platform": 0,
       "x_platform": 0,
-      "threads_platform": 0,
-      "instagram_platform": 0,
-      "ai_product_news": 0,
-      "youtube_money_change": 0,
-      "youtube_shop_affiliate": 0,
       "coupang_platform": 0,
-      "creator_commerce": 0
+      "youtube_shop_affiliate": 0,
+      "instagram_platform": 0,
+      "youtube_money_change": 9,
+      "ai_product_news": 10,
+      "creator_commerce": 2
     },
     "errors": [
-      "youtube_ypp: HTTPError: HTTP Error 503: Service Unavailable",
-      "affiliate: HTTPError: HTTP Error 503: Service Unavailable",
-      "policy: HTTPError: HTTP Error 503: Service Unavailable",
-      "apptech: HTTPError: HTTP Error 503: Service Unavailable",
-      "loan: HTTPError: HTTP Error 503: Service Unavailable",
-      "blog_ads: HTTPError: HTTP Error 503: Service Unavailable",
-      "benefit: HTTPError: HTTP Error 503: Service Unavailable",
-      "sns_growth: HTTPError: HTTP Error 503: Service Unavailable",
-      "tax: HTTPError: HTTP Error 503: Service Unavailable",
-      "deposit: HTTPError: HTTP Error 503: Service Unavailable",
-      "reviewer: HTTPError: HTTP Error 503: Service Unavailable",
-      "ai_creator: HTTPError: HTTP Error 503: Service Unavailable",
-      "creator_campaign: HTTPError: HTTP Error 503: Service Unavailable",
-      "useful_info: HTTPError: HTTP Error 503: Service Unavailable",
-      "chatgpt_update: HTTPError: HTTP Error 503: Service Unavailable",
-      "instagram_metrics: HTTPError: HTTP Error 503: Service Unavailable",
-      "platform: HTTPError: HTTP Error 503: Service Unavailable",
-      "digital_tip: HTTPError: HTTP Error 503: Service Unavailable",
-      "youtube_metrics: HTTPError: HTTP Error 503: Service Unavailable",
-      "gemini_update: HTTPError: HTTP Error 503: Service Unavailable",
-      "naver_creator_money: HTTPError: HTTP Error 503: Service Unavailable",
-      "claude_update: HTTPError: HTTP Error 503: Service Unavailable",
-      "freelance_market: HTTPError: HTTP Error 503: Service Unavailable",
-      "youtube_shopping: HTTPError: HTTP Error 503: Service Unavailable",
-      "chrome_tip: HTTPError: HTTP Error 503: Service Unavailable",
-      "creator_sponsorship: HTTPError: HTTP Error 503: Service Unavailable",
-      "smartstore_seller: HTTPError: HTTP Error 503: Service Unavailable",
-      "digital_product: HTTPError: HTTP Error 503: Service Unavailable",
-      "youtube_shorts_metrics: HTTPError: HTTP Error 503: Service Unavailable",
-      "tech_reviewer: HTTPError: HTTP Error 429: Too Many Requests",
-      "threads_growth: HTTPError: HTTP Error 503: Service Unavailable",
-      "youtube_channel_metrics: HTTPError: HTTP Error 503: Service Unavailable",
-      "instagram_reels_metrics: HTTPError: HTTP Error 503: Service Unavailable",
-      "beauty_reviewer: HTTPError: HTTP Error 503: Service Unavailable",
-      "x_account_metrics: HTTPError: HTTP Error 503: Service Unavailable",
-      "food_reviewer: HTTPError: HTTP Error 503: Service Unavailable",
-      "tiktok_metrics: HTTPError: HTTP Error 503: Service Unavailable",
-      "naver_blog_metrics: HTTPError: HTTP Error 503: Service Unavailable",
-      "travel_reviewer: HTTPError: HTTP Error 503: Service Unavailable",
-      "creator_ambassador: HTTPError: HTTP Error 503: Service Unavailable",
-      "ai_coding: HTTPError: HTTP Error 503: Service Unavailable",
-      "app_beta_reviewer: HTTPError: HTTP Error 503: Service Unavailable",
-      "ai_video_tools: HTTPError: HTTP Error 503: Service Unavailable",
-      "ai_agents: HTTPError: HTTP Error 503: Service Unavailable",
-      "ai_search: HTTPError: HTTP Error 503: Service Unavailable",
-      "korean_ai: HTTPError: HTTP Error 503: Service Unavailable",
-      "ai_image_tools: HTTPError: HTTP Error 503: Service Unavailable",
-      "pc_tip: HTTPError: HTTP Error 503: Service Unavailable",
-      "public_data_tip: HTTPError: HTTP Error 503: Service Unavailable",
-      "mobile_tip: HTTPError: HTTP Error 503: Service Unavailable",
-      "privacy_tip: HTTPError: HTTP Error 503: Service Unavailable",
-      "productivity_tip: HTTPError: HTTP Error 503: Service Unavailable",
-      "local_currency: HTTPError: HTTP Error 503: Service Unavailable",
-      "energy_support: HTTPError: HTTP Error 503: Service Unavailable",
-      "employment_support: HTTPError: HTTP Error 503: Service Unavailable",
-      "travel_tip: HTTPError: HTTP Error 503: Service Unavailable",
-      "telecom_discount: HTTPError: HTTP Error 503: Service Unavailable",
-      "card_benefit: HTTPError: HTTP Error 503: Service Unavailable",
-      "family_benefit: HTTPError: HTTP Error 503: Service Unavailable",
-      "smallbiz_money: HTTPError: HTTP Error 503: Service Unavailable",
-      "education_support: HTTPError: HTTP Error 503: Service Unavailable",
-      "pension_tax: HTTPError: HTTP Error 503: Service Unavailable",
-      "tax_refund: HTTPError: HTTP Error 503: Service Unavailable",
-      "isa_change: HTTPError: HTTP Error 503: Service Unavailable",
-      "bank_product: HTTPError: HTTP Error 503: Service Unavailable",
-      "youtube_policy: HTTPError: HTTP Error 503: Service Unavailable",
-      "pension_public: HTTPError: HTTP Error 503: Service Unavailable",
-      "mortgage_policy: HTTPError: HTTP Error 503: Service Unavailable",
-      "naver_platform: HTTPError: HTTP Error 503: Service Unavailable",
-      "x_platform: HTTPError: HTTP Error 503: Service Unavailable",
-      "threads_platform: HTTPError: HTTP Error 503: Service Unavailable",
-      "instagram_platform: HTTPError: HTTP Error 503: Service Unavailable",
-      "ai_product_news: HTTPError: HTTP Error 503: Service Unavailable",
-      "youtube_money_change: HTTPError: HTTP Error 503: Service Unavailable",
-      "youtube_shop_affiliate: HTTPError: HTTP Error 503: Service Unavailable",
-      "coupang_platform: HTTPError: HTTP Error 503: Service Unavailable",
-      "creator_commerce: HTTPError: HTTP Error 503: Service Unavailable"
+      "claude_update: HTTPError: HTTP Error 429: Too Many Requests",
+      "travel_tip: HTTPError: HTTP Error 429: Too Many Requests",
+      "coupang_platform: HTTPError: HTTP Error 429: Too Many Requests",
+      "instagram_platform: HTTPError: HTTP Error 429: Too Many Requests"
     ]
   }
 }
