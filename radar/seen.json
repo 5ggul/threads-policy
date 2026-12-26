@@ -1,67 +1,5 @@
 [
   {
-    "topic_id": "youtube_analytics_official",
-    "title": ", version 1.0 of the weekly references report for content owners ( content_owner_active_references_a1 ) is deprecated and has been replaced by Version 1.1 ( content_owner_active_re",
-    "tokens": [
-      "a1",
-      "active",
-      "and",
-      "been",
-      "by",
-      "content",
-      "deprecated",
-      "for",
-      "has",
-      "is",
-      "of",
-      "owner",
-      "owners",
-      "re",
-      "references",
-      "replaced",
-      "report",
-      "the",
-      "version",
-      "weekly"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "topic_id": "openai_official",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "tokens": [
-      "agents",
-      "ai",
-      "and",
-      "api",
-      "check",
-      "codex",
-      "decisions",
-      "in",
-      "keeps",
-      "ollive",
-      "the",
-      "with"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "topic_id": "openai_official",
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "tokens": [
-      "ai",
-      "and",
-      "builds",
-      "codex",
-      "daybreak",
-      "perplexity",
-      "search",
-      "secures",
-      "with"
-    ],
-    "date": "2026-12-18"
-  },
-  {
     "topic_id": "reviewer",
     "title": "보은 신활력 서포터즈 모집…월 최대 50만원",
     "tokens": [
@@ -1533,5 +1471,170 @@
       "지방은행"
     ],
     "date": "2026-12-25"
+  },
+  {
+    "topic_id": "deposit",
+    "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+    "tokens": [
+      "금리조건",
+      "맞나",
+      "이곳에서",
+      "적금",
+      "진짜",
+      "한눈에"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "deposit",
+    "title": "다시 돌아온 연 4% 예금… 금리 상승기엔 만기 분산이 유리",
+    "tokens": [
+      "금리",
+      "다시",
+      "돌아온",
+      "만기",
+      "분산이",
+      "상승기엔",
+      "예금",
+      "유리"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "mobile_tip",
+    "title": "애플, iOS 27.3 업데이트…시리 AI 역량 강화·아이폰 듀오 최적화앱 ↑",
+    "tokens": [
+      "ai",
+      "ios",
+      "강화",
+      "듀오",
+      "시리",
+      "아이폰",
+      "애플",
+      "역량",
+      "최적화앱"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "platform",
+    "title": "네이버, 'AI탭'에도 쇼핑 광고 띄운다…AI 서비스 수익화 속도",
+    "tokens": [
+      "ai",
+      "ai탭",
+      "광고",
+      "네이버",
+      "띄운다",
+      "속도",
+      "쇼핑",
+      "수익화",
+      "에도"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "loan",
+    "title": "주담대 변동금리 또 오른다…어느새 연 6%대 중반까지 '껑충'(종합)",
+    "tokens": [
+      "껑충",
+      "변동금리",
+      "어느새",
+      "오른다",
+      "종합",
+      "주담대",
+      "중반까지"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "digital_tip",
+    "title": "업데이트 미룬 아이폰, 웹페이지 보기만 해도 감염…암호화폐 지갑까지 털렸다",
+    "tokens": [
+      "감염",
+      "미룬",
+      "보기만",
+      "아이폰",
+      "암호화폐",
+      "웹페이지",
+      "지갑까지",
+      "털렸다",
+      "해도"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "ai_image_tools",
+    "title": "\"빗소리 깔고 천둥소리 넣어줘\"…오픈AI, 챗GPT·코덱스에 음향 생성 AI 도입",
+    "tokens": [
+      "ai",
+      "깔고",
+      "넣어줘",
+      "도입",
+      "빗소리",
+      "생성",
+      "오픈ai",
+      "음향",
+      "챗gpt",
+      "천둥소리",
+      "코덱스에"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "loan",
+    "title": "주담대 금리, 14년 8개월 만에 5%대 진입할까[한은 미리보기]",
+    "tokens": [
+      "14년",
+      "8개월",
+      "금리",
+      "만에",
+      "미리보기",
+      "주담대",
+      "진입할까",
+      "한은"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "loan",
+    "title": "“금리 내릴 줄 알았습니다”…변동금리의 배신, 주담대 이자 어느새 6.6%",
+    "tokens": [
+      "금리",
+      "내릴",
+      "배신",
+      "변동금리의",
+      "알았습니다",
+      "어느새",
+      "이자",
+      "주담대"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "ai_product_news",
+    "title": "AI통번역으로 건설현장 외국인 근로자와 대화…구독서비스 출시",
+    "tokens": [
+      "ai통번역으로",
+      "건설현장",
+      "구독서비스",
+      "근로자와",
+      "대화",
+      "외국인",
+      "출시"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "topic_id": "deposit",
+    "title": "4%대 정기예금 돌아왔다…은행권 수신금리 인상 속도",
+    "tokens": [
+      "돌아왔다",
+      "속도",
+      "수신금리",
+      "은행권",
+      "인상",
+      "정기예금"
+    ],
+    "date": "2026-12-26"
   }
 ]
