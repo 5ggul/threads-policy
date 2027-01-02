@@ -1,321 +1,59 @@
 {
-  "generated_at": "2027-01-01 16:36 KST",
+  "generated_at": "2027-01-02 16:03 KST",
   "counts": {
     "부업": 0,
-    "재테크": 7,
-    "혜택": 2,
+    "재테크": 1,
+    "혜택": 0,
     "SNS분석": 0,
-    "리뷰어": 1,
-    "AI": 2,
-    "꿀팁": 1,
+    "리뷰어": 0,
+    "AI": 1,
+    "꿀팁": 0,
     "플랫폼": 0
   },
   "items": [
     {
-      "id": "creator_ambassador-이랜드키디키디상반기공식서포터즈키디크루100명모집",
-      "topic_id": "creator_ambassador",
-      "lane": "리뷰어",
-      "label": "브랜드 앰배서더",
-      "status": "PICK",
-      "score": 81,
-      "headline": "이랜드 키디키디, 상반기 공식 서포터즈 '키디크루' 100명 모집",
-      "why_now": "신청·선정·제공 조건이 있는 실제 참여 기회.",
-      "angle": "활동기간·제공혜택·필수 콘텐츠 수를 정리",
-      "check_first": "브랜드 공식 캠페인 페이지 확인",
-      "money_signal": [],
-      "published_at": "2026-12-31T01:48:40+00:00",
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "이랜드 키디키디, 상반기 공식 서포터즈 '키디크루' 100명 모집",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jN1RFQ2Q0eVRzd1djQzBYb3pYZUVjNVZkU25vOEhYYy1qMmZZbWpzVnFna1JMU0VRUlFjZFRsYzRtTnpVU3p5OElCMnkxNlB4Nm42UEZkSXhOU03SAWBBVV95cUxOODA4ZXhwbm9ydnNybDF5bUxDeFA2ZExaT0tUSGZtODVtWHNIOThjcVRvenJVbmE2bGJOMVZEeVg0UmtTWnpkeG1odllzNzVUM2FvNjNUbFNfcDdwNkJaTF8?oc=5"
-        },
-        {
-          "name": "서울파이낸스",
-          "title": "[패션브리핑] 이랜드 키디키디, 내년 상반기 공식 서포터즈 '키디크루' 모집 외",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTMktsaVB5T0lkY21ScjUtTV96UU1kWW82QzA5bTlzZkpTWWYtQjZLaXNJSTlTT2Q1WllxTEg2RVQxb3ZCUllRV1cyMGM1cmY1Rk9BLTBhSDZzRnBfeTJwb0NJWmQzM1F6TEE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "loan-180만원아꼈어요새해주담대이자줄이려면",
-      "topic_id": "loan",
-      "lane": "재테크",
-      "label": "대출·금리",
-      "status": "WATCH",
-      "score": 75,
-      "headline": "“180만원 아꼈어요”…새해 주담대 이자 줄이려면",
-      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
-      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
-      "money_signal": [
-        "180만원"
-      ],
-      "published_at": "2026-12-31T21:00:05+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "이데일리",
-          "title": "“180만원 아꼈어요”…새해 주담대 이자 줄이려면",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmNfblJtV0YtMERzUi1mMFN0cDB3UlBabmMzNGpxbkl6NmE0XzY5RnVfNktsR0NIc0xPMTViOTQxSDhzeHIzUHVVNzk2RVFmbzNpa1V0bHdHSVNCVDFYRTdQa1luNVhpSEJrT0tOT1IzLWVyaWpYTzczRlJUdk5UNQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "energy_support-최대85만원냉난방비지원에너지바우처신청일주일남았다",
-      "topic_id": "energy_support",
-      "lane": "혜택",
-      "label": "에너지 지원",
-      "status": "WATCH",
-      "score": 75,
-      "headline": "최대 85만원 냉난방비 지원…에너지바우처 신청 일주일 남았다",
-      "why_now": "대상·금액·기한을 놓치면 못 받는 정보.",
-      "angle": "대상·금액·신청방법과 실제 절감액",
-      "check_first": "한전·가스공사·정부 공식 공고 확인",
-      "money_signal": [
-        "85만원"
-      ],
-      "published_at": "2026-12-24T01:59:18+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "뉴시스",
-          "title": "최대 85만원 냉난방비 지원…에너지바우처 신청 일주일 남았다",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zOGFETk9MREkybWRDQUZpQ1dFZDF2TzNKejNPbkdEdkhFaUxURkhyS2dkUlExZGUyajZZRkhPd3BnTDRnX2FCTnJiczhGX0hJQkpMWWxPN1hRQTljNmlyTtIBeEFVX3lxTE9KMHNtVUtsUXZWc1QweF9kemlTVHl4SlBUXzlwQVVuMWRXRUpKQ0stZlF1V3RDMmsycXcxMlBuQ2NfZkVWSGdleXo2bk5iTHVpTjRLTzhwelRleUlscmY2MDJfaXRVMjVLVXBDMnFMdVl2RUpQckJVNQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "benefit-기장군전군민대상민생활력지원금1인당30만원지급",
-      "topic_id": "benefit",
-      "lane": "혜택",
-      "label": "환급·캐시백",
-      "status": "WATCH",
-      "score": 74,
-      "headline": "기장군, 전 군민 대상 '민생활력지원금' 1인당 30만 원 지급",
-      "why_now": "대상·금액·기한을 놓치면 못 받는 정보.",
-      "angle": "누가 얼마를 언제까지 신청하면 받는지",
-      "check_first": "운영기관 공식 공고에서 대상·기간·예산소진 여부 확인",
-      "money_signal": [
-        "30만 원"
-      ],
-      "published_at": "2026-12-23T08:00:00+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "기장군, 전 군민 대상 '민생활력지원금' 1인당 30만 원 지급",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RWXJkTFhLaWp3cF9GN19JOVJobThuVi1wdXRMYl9iSVl5TksyaDY5ZVV2eEpXaTRvNVJYS0k5NEpOZjhzVGo3NDQ5bG4yUkpaZG14Y3Nld2gwRE0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "loan-2027경제정책저신용저소득층에100만원대출연45로10년상환",
-      "topic_id": "loan",
-      "lane": "재테크",
-      "label": "대출·금리",
-      "status": "WATCH",
-      "score": 74,
-      "headline": "[2027 경제정책] 저신용·저소득층에 100만원 대출…연 4.5%로 10년 상환",
-      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
-      "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
-      "money_signal": [
-        "100만원",
-        "4.5%"
-      ],
-      "published_at": "2026-12-22T08:00:00+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "[2027 경제정책] 저신용·저소득층에 100만원 대출…연 4.5%로 10년 상환",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtc1JCc0pFRUw3dGdwVjVYN3NQaTFXcG1SQWM1Zm82LW9uTS1PVGJaMm5UWURVMXZ0UGdUS3lJdzl2eWVoajVKMGNqTUpuUGZyMzB1T1RsRklGVkXSAWBBVV95cUxPQzJQTXl4d1p0TFhXVlhWTlNYbWdYN2xzV3Y5aDBtLTNWZDlPeGdzLXhKX2RxYWFDak5pTHdiNTMtaF96TG51Q0U4V1dYcnZpTFY3VWo5WkZ6Nlc1Ym00Mkw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "tax-이자배당전액비과세isa출시혼인신고땐100만원축하금",
-      "topic_id": "tax",
-      "lane": "재테크",
-      "label": "절세",
-      "status": "WATCH",
-      "score": 73,
-      "headline": "이자·배당 전액 비과세 ISA 출시 … 혼인신고땐 100만원 축하금",
-      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "바뀐 한도·공제율을 실제 절세액으로 환산",
-      "check_first": "기획재정부·국세청 공식 안내에서 적용연도 확인",
-      "money_signal": [
-        "100만원"
-      ],
-      "published_at": "2026-12-31T07:28:05+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "매일경제",
-          "title": "이자·배당 전액 비과세 ISA 출시 … 혼인신고땐 100만원 축하금",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DYlpTTXlicHE4bkc0eWZybUNDSE5kSFluaUtzYTVJaHY4eWNyWFFmU2VPOUdITFZBODhRR1g3SnlmaVpWR3JTMjF6QVpvaF9RLWJUNg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ai_product_news-이노래사람이만들었습니다증명하는ai수노창작기록기능출시",
-      "topic_id": "ai_product_news",
+      "id": "ai_agents-ai에이전트클릭출시일주일만에중단새기능추가작업",
+      "topic_id": "ai_agents",
       "lane": "AI",
-      "label": "AI 신제품",
-      "status": "WATCH",
-      "score": 72,
-      "headline": "\"이 노래, 사람이 만들었습니다\" 증명하는 AI…수노, 창작 기록 기능 출시",
-      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
-      "angle": "새 AI 제품·기능이 실제 업무나 콘텐츠 제작에 쓸 만한지",
-      "check_first": "회사 공식 발표에서 출시일·요금·사용 가능 지역 확인",
-      "money_signal": [],
-      "published_at": "2027-01-01T04:47:00+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "조선일보",
-          "title": "\"이 노래, 사람이 만들었습니다\" 증명하는 AI…수노, 창작 기록 기능 출시",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWZWWTE5Rm9sY21UXzlBNmJXa19ZSElPVEdrUll4TEpGdnN6Q1gwT09IbTBOeTFzYkxfMWVoMnVQVE82RzhHRlFZMWI4Zllxb1QyOWNHMm10T1FEdkRwTkRha2J5dlV3aXRMZlYyWnNYbGxYemw1Nnh2TnBBMTFVb2tFZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "digital_tip-아이폰에말만하면앱이뚝딱오픈ai코덱스신기능공개",
-      "topic_id": "digital_tip",
-      "lane": "꿀팁",
-      "label": "디지털 꿀팁",
-      "status": "WATCH",
-      "score": 71,
-      "headline": "아이폰에 말만 하면 앱이 뚝딱…오픈AI, 코덱스 신기능 공개",
-      "why_now": "무료 기능·설정·공식 서비스처럼 바로 적용 가능한 정보.",
-      "angle": "지금 바로 켜거나 바꾸면 시간·돈을 아끼는 설정인지",
-      "check_first": "공식 도움말에서 지원 기기·버전·적용 조건 확인",
-      "money_signal": [],
-      "published_at": "2026-12-29T05:03:31+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "디지털투데이",
-          "title": "아이폰에 말만 하면 앱이 뚝딱…오픈AI, 코덱스 신기능 공개",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ub1NfaEFER2xZSTNzajh0SElwQVREeHo2czJBbWlOWHJ2ZEJpS2J0VGtJT3RfVFkwTnlGSHlzZm1yNVN3cWNfaU0ybFlHRHJWR1pKWEdjUnhGY29MZ3pMQkV2V2lMekJacjhyVU01UVlXeUU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "loan-변동형주담대중도상환수수료줄인상대출갈아타기부담커진다",
-      "topic_id": "loan",
-      "lane": "재테크",
-      "label": "대출·금리",
+      "label": "AI 에이전트",
       "status": "WATCH",
       "score": 69,
-      "headline": "변동형 주담대 중도상환수수료 줄인상⋯대출 갈아타기 부담 커진다",
+      "headline": "AI에이전트 '클릭', 출시 일주일만에 중단…\"새 기능 추가 작업\"",
+      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
+      "angle": "반복 업무를 실제로 어디까지 자동화할 수 있는지",
+      "check_first": "공식 문서의 권한·요금·지원 도구 확인",
+      "money_signal": [],
+      "published_at": "2026-12-23T08:31:34+00:00",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "AI에이전트 '클릭', 출시 일주일만에 중단…\"새 기능 추가 작업\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nQnM5Y2U1YTJqUFhEa3dyV1BWRk9INGVNN3F0SUU4RklqcWRYblp5Q1M5QjI0MG5hcER3c05IUXhldnhXS2lZdjIzUE9wOFQzMHhLX1JxcXVRc3PSAWBBVV95cUxQekllNExZaHRfcFliVVBoRXY1ZGloVFlOZ09IamhXUzFXT1dBVm1hS1BaV0xiRE9HN1FzWndIS3RwTWI3dU5KZ0laU2dremgzVVMxMERrbGxNR2paNzNwVHo?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "loan-달라지는금융정책대출액4억dsr35넘으면고위험주담대기준바뀐다",
+      "topic_id": "loan",
+      "lane": "재테크",
+      "label": "대출·금리",
+      "status": "WATCH",
+      "score": 68,
+      "headline": "[달라지는 금융정책] ① 대출액 4억·DSR 35% 넘으면 '고위험'...주담대 기준 바뀐다",
       "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
       "angle": "금리 차이가 월 이자와 총이자에 얼마 차이 나는지",
       "check_first": "중도상환수수료·우대조건·실제 적용금리 확인",
-      "money_signal": [],
-      "published_at": "2026-12-31T21:00:00+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "아이뉴스24",
-          "title": "변동형 주담대 중도상환수수료 줄인상⋯대출 갈아타기 부담 커진다",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QLWdWSElFeEVDWFBMa3dHMUdMdnlCU2xRblJFRHN3SlkzaVkxV29fUjRqdG1Zamw5RmZtLURWekI5V0N3UnZIV3Y2bHU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "deposit-연7금리주는적금금리만보고부었다간낭패",
-      "topic_id": "deposit",
-      "lane": "재테크",
-      "label": "예적금",
-      "status": "WATCH",
-      "score": 69,
-      "headline": "'연 7%' 금리 주는 적금?…금리만 보고 부었다간 낭패",
-      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "광고금리 말고 실제 세후 이자와 우대조건",
-      "check_first": "금융회사 공식 상품설명서·금융상품한눈에 확인",
       "money_signal": [
-        "7%"
+        "35%"
       ],
-      "published_at": "2026-12-21T08:00:00+00:00",
+      "published_at": "2026-12-31T22:00:00+00:00",
       "source_count": 1,
       "sources": [
         {
-          "name": "SBS 뉴스",
-          "title": "'연 7%' 금리 주는 적금?…금리만 보고 부었다간 낭패",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MblZtblY4dUIwY3JDVEd5WXNtbFNPSjZsX3RqOEFwdG9uRDRVRVR1WHUwbUZsNl8xdHIzX3pWVEg3WmZFMmkyQjduVlNRTERCMWFRaTRUUkJFOXFoRW1nUTk5VGdqWWU1MHfSAWZBVV95cUxNVmlCR2w1b1NKMzVxdWs5YzZJenFnQ2tvX0RSd2lNLURNS2daejNBTmpvRnRVR1I4UEJ3NXVNYWNGYmpULW5mckpJSzlJQVBjdEVUQS03UjNNb3JQaVB2WkN2akt3Q3c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "deposit-24개월최고연700케이뱅크마이키즈적금이주의은행적금금리12월4주",
-      "topic_id": "deposit",
-      "lane": "재테크",
-      "label": "예적금",
-      "status": "WATCH",
-      "score": 68,
-      "headline": "24개월 최고 연 7.00%…케이뱅크 '마이키즈 적금' [이주의 은행 적금금리-12월 4주]",
-      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "광고금리 말고 실제 세후 이자와 우대조건",
-      "check_first": "금융회사 공식 상품설명서·금융상품한눈에 확인",
-      "money_signal": [
-        "7.00%"
-      ],
-      "published_at": "2026-12-26T22:15:00+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "한국금융신문",
-          "title": "24개월 최고 연 7.00%…케이뱅크 '마이키즈 적금' [이주의 은행 적금금리-12월 4주]",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aZzI1SHAzZTVzM0Rvb3JPWTUzczFvdzU5c1lfNXpJRE4tUThEX20zZ0ctSVdybDA4aG1vTTF3c09BdWE3VTlycFBOSWlDYWVqbGtOZWVudzJrcTlrVFpCQlhvd1pyZEJHZVo0d2hkZmpBaTdvVHhWYjdEcEU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ai_image_tools-오픈ai에이다앤트로픽소넷56속도조절외치고18종출시경쟁",
-      "topic_id": "ai_image_tools",
-      "lane": "AI",
-      "label": "AI 이미지",
-      "status": "WATCH",
-      "score": 68,
-      "headline": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁",
-      "why_now": "새 기능·도구를 업무·콘텐츠 제작에 바로 시험할 가치가 있음.",
-      "angle": "썸네일·광고 이미지 제작에 바로 쓸 기능",
-      "check_first": "공식 요금·상업이용·저작권 정책 확인",
-      "money_signal": [],
-      "published_at": "2026-12-22T08:00:00+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "전자신문",
-          "title": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GY0RoYU5JeGhPbnpLUWFUcVJhblR2eVg4ZXU0eGdkbEUzRkRscWd5MERDSDFHeXg3RkRrT0tCVndsc3ZQSTNOQlE4dk5EZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "deposit-연준이어ecb도금리인상예금금리025포인트올려",
-      "topic_id": "deposit",
-      "lane": "재테크",
-      "label": "예적금",
-      "status": "WATCH",
-      "score": 68,
-      "headline": "연준 이어 ECB도 금리 인상…예금금리 0.25%포인트 올려",
-      "why_now": "금리·세제·상품 조건이 실제 돈 차이로 이어지는 변화.",
-      "angle": "광고금리 말고 실제 세후 이자와 우대조건",
-      "check_first": "금융회사 공식 상품설명서·금융상품한눈에 확인",
-      "money_signal": [
-        "0.25%"
-      ],
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "아주경제",
-          "title": "연준 이어 ECB도 금리 인상…예금금리 0.25%포인트 올려",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NdEdoWHhGWUlJLU1BWlpxMTZibGFUdmFtc1dsd0JTWHB6RlUzdDNhX3hrWlBSME1YcG9QWkxSWjNZS2JadVJ5OThjOEJVZ3ZtSGFqbGczYVRrQQ?oc=5"
+          "name": "뉴스핌",
+          "title": "[달라지는 금융정책] ① 대출액 4억·DSR 35% 넘으면 '고위험'...주담대 기준 바뀐다",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yTGN2MGJGM2xkeFcxSlVjcloyN2cyLVpsRUJwUFBnT3RYbGJMZXZRQ2VJaTBjRmpZSUN3Q2hwbUJFbGVQQUw5dUY3VzJOdEs1M1d1RDRodEJnRzBY?oc=5"
         }
       ]
     }
@@ -323,87 +61,87 @@
   "meta": {
     "window_days": 14,
     "refresh_policy": "daily_replace_no_repeat_7d",
-    "raw_articles": 18,
-    "shown": 13,
+    "raw_articles": 2,
+    "shown": 2,
     "topic_raw_counts": {
-      "youtube_ypp": 0,
       "apptech": 0,
-      "tax": 1,
       "affiliate": 0,
+      "tax": 1,
+      "youtube_ypp": 0,
       "blog_ads": 0,
       "benefit": 5,
+      "loan": 18,
       "policy": 2,
-      "deposit": 28,
       "sns_growth": 0,
-      "loan": 20,
-      "openai_official": 4,
+      "deposit": 20,
+      "openai_official": 3,
       "reviewer": 2,
-      "creator_campaign": 0,
-      "youtube_metrics": 0,
-      "digital_tip": 2,
-      "ai_creator": 0,
-      "chatgpt_update": 0,
-      "useful_info": 9,
       "instagram_metrics": 0,
-      "platform": 0,
-      "chrome_tip": 0,
-      "naver_creator_money": 0,
+      "youtube_metrics": 0,
+      "creator_campaign": 0,
+      "chatgpt_update": 0,
+      "useful_info": 8,
       "gemini_update": 0,
+      "digital_tip": 2,
+      "platform": 0,
+      "naver_creator_money": 0,
+      "ai_creator": 0,
       "claude_update": 0,
-      "freelance_market": 0,
-      "smartstore_seller": 0,
-      "digital_product": 0,
+      "chrome_tip": 0,
       "youtube_shopping": 0,
+      "smartstore_seller": 0,
+      "freelance_market": 0,
+      "digital_product": 0,
       "creator_sponsorship": 0,
       "instagram_reels_metrics": 0,
-      "youtube_shorts_metrics": 0,
-      "youtube_analytics_official": 1,
       "naver_blog_metrics": 0,
-      "beauty_reviewer": 0,
-      "food_reviewer": 0,
-      "youtube_channel_metrics": 0,
+      "youtube_shorts_metrics": 0,
       "threads_growth": 0,
+      "beauty_reviewer": 0,
+      "youtube_analytics_official": 1,
+      "youtube_channel_metrics": 0,
+      "food_reviewer": 0,
+      "tiktok_metrics": 0,
       "x_account_metrics": 0,
       "tech_reviewer": 0,
-      "tiktok_metrics": 0,
       "travel_reviewer": 0,
+      "creator_ambassador": 4,
       "app_beta_reviewer": 0,
-      "creator_ambassador": 5,
+      "ai_image_tools": 0,
       "ai_video_tools": 1,
-      "ai_agents": 2,
-      "ai_coding": 0,
-      "ai_image_tools": 1,
       "ai_search": 0,
-      "mobile_tip": 2,
-      "travel_tip": 0,
+      "ai_coding": 0,
+      "pc_tip": 0,
+      "ai_agents": 2,
+      "privacy_tip": 1,
       "korean_ai": 0,
       "productivity_tip": 0,
+      "travel_tip": 0,
       "public_data_tip": 0,
-      "energy_support": 1,
-      "pc_tip": 0,
       "telecom_discount": 0,
-      "privacy_tip": 1,
+      "energy_support": 1,
+      "mobile_tip": 2,
       "local_currency": 0,
-      "education_support": 0,
       "employment_support": 0,
       "card_benefit": 0,
-      "family_benefit": 0,
-      "bank_product": 2,
+      "bank_product": 1,
+      "education_support": 0,
       "isa_change": 1,
-      "smallbiz_money": 0,
-      "pension_tax": 0,
+      "family_benefit": 0,
       "mortgage_policy": 0,
+      "pension_tax": 0,
+      "smallbiz_money": 0,
+      "pension_public": 0,
       "tax_refund": 0,
       "youtube_policy": 0,
-      "pension_public": 0,
       "instagram_platform": 0,
-      "x_platform": 0,
       "threads_platform": 0,
+      "x_platform": 0,
       "naver_platform": 0,
       "coupang_platform": 0,
       "youtube_shop_affiliate": 0,
-      "ai_product_news": 2,
       "youtube_money_change": 0,
+      "ai_product_news": 2,
       "creator_commerce": 0
     },
     "errors": []
